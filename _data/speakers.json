@@ -8,14 +8,16 @@
       "orcid": "https://orcid.org/0000-0003-0216-3930",
       "github": "https://github.com/bradleypallen/",
       "linkedin": "https://www.linkedin.com/in/bpallen"
-    }
+    },
+    "photo": "/assets/portraits/bradley-allen.jpg"
   },
   {
     "id": "konstantine-arkoudas",
     "name": "Konstantine Arkoudas",
     "links": {
       "website": "https://people.csail.mit.edu/kostas/"
-    }
+    },
+    "photo": "https://kinit.sk/wp-content/uploads/2026/10/arkoudas-konstantine.png"
   },
   {
     "id": "shreya-banerjee",
@@ -84,21 +86,16 @@
     "name": "Melvin Fitting",
     "links": {
       "university": "https://www.gc.cuny.edu/people/melvin-fitting"
-    }
+    },
+    "photo": "https://sartemov.ws.gc.cuny.edu/files/2023/01/Fitting-1200x1372.jpg"
   },
   {
     "id": "leonard-fowler",
     "name": "Leonard Fowler",
     "links": {
       "thesis": "https://opensiuc.lib.siu.edu/theses/3508/"
-    }
-  },
-  {
-    "id": "ethan-gertler",
-    "name": "Ethan Gertler",
-    "links": {
-      "publications": "https://www.csauthors.net/ethan-gertler/"
-    }
+    },
+    "photo": "https://smss.siu.edu/_common/images/grad-students/fowler.jpg"
   },
   {
     "id": "michael-giancola",
@@ -118,7 +115,8 @@
     "links": {
       "github": "https://github.com/naveensundarg",
       "publications": "https://ijcai.org/authors/naveen-sundar-govindarajulu/"
-    }
+    },
+    "photo": "/assets/portraits/naveen-sundar-govindarajulu.webp"
   },
   {
     "id": "jitka-kadlecikova",
@@ -133,7 +131,8 @@
     "name": "Armin Karic",
     "links": {
       "project": "https://www.cs.albany.edu/~patrey/ICSI499/DemoScheduleFA2024.html"
-    }
+    },
+    "photo": "/assets/portraits/armin-karic.jpg"
   },
   {
     "id": "shay-logan",
@@ -141,7 +140,8 @@
     "links": {
       "university": "https://www.k-state.edu/philos/about/people/faculty/Logan.html",
       "philpeople": "https://philpeople.org/profiles/shay-logan"
-    }
+    },
+    "photo": "https://www.k-state.edu/philos/images/shay%20logan.jpg"
   },
   {
     "id": "ana-milanova",

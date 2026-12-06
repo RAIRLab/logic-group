@@ -1,5 +1,9 @@
-// A remote portrait may move while the speaker's profile remains useful.
-for (const image of document.querySelectorAll('.member-photo')) {
-  image.addEventListener('error', () => { image.hidden = true; });
-  if (image.complete && image.naturalWidth === 0) image.hidden = true;
+for (const image of document.querySelectorAll('.speaker-photo')) {
+  function useFallback() {
+    if (image.getAttribute('src') !== image.dataset.fallback) {
+      image.src = image.dataset.fallback;
+    }
+  }
+  image.addEventListener('error', useFallback, { once: true });
+  if (image.complete && image.naturalWidth === 0) useFallback();
 }
