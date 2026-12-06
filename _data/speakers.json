@@ -1,0 +1,226 @@
+[
+  {
+    "id": "bradley-allen",
+    "name": "Bradley P. Allen",
+    "links": {
+      "website": "https://bradleypallen.org/",
+      "scholar": "https://scholar.google.com/citations?user=cdQ_HrAAAAAJ",
+      "orcid": "https://orcid.org/0000-0003-0216-3930",
+      "github": "https://github.com/bradleypallen/",
+      "linkedin": "https://www.linkedin.com/in/bpallen"
+    }
+  },
+  {
+    "id": "konstantine-arkoudas",
+    "name": "Konstantine Arkoudas",
+    "links": {
+      "website": "https://people.csail.mit.edu/kostas/"
+    }
+  },
+  {
+    "id": "shreya-banerjee",
+    "name": "Shreya Banerjee",
+    "links": {
+      "university": "https://www.lsuneworleans.edu/faculty/shreya-banerjee",
+      "dblp": "https://dblp.org/pid/169/2074-1.html",
+      "linkedin": "https://www.linkedin.com/in/shreyabbanerjee/"
+    },
+    "photo": "https://cdn.prod.website-files.com/6a05cd47ac20481315e10a39/6a0610d25d476a9add9765f1_Banerjee.jpeg"
+  },
+  {
+    "id": "marta-bilkova",
+    "name": "Marta Bílková",
+    "links": {
+      "website": "https://sites.google.com/view/martabilkova/home",
+      "scholar": "https://scholar.google.com/citations?user=RLYD5ewAAAAJ"
+    },
+    "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=RLYD5ewAAAAJ&citpid=2"
+  },
+  {
+    "id": "selmer-bringsjord",
+    "name": "Selmer Bringsjord",
+    "links": {
+      "website": "https://kryten.mm.rpi.edu/selmerbringsjord.html",
+      "university": "https://faculty.rpi.edu/selmer-bringsjord",
+      "orcid": "https://orcid.org/0000-0002-5700-1990"
+    },
+    "photo": "/assets/portraits/selmer-bringsjord.webp"
+  },
+  {
+    "id": "kimberly-cornell",
+    "name": "Kimberly Cornell",
+    "links": {
+      "university": "https://www.albany.edu/cehc/faculty/kimberly-cornell",
+      "lab": "https://cybercryptolab.github.io/"
+    },
+    "photo": "/assets/portraits/kimberly-cornell.jpg"
+  },
+  {
+    "id": "xiye-fan",
+    "name": "Xiye Fan",
+    "links": {
+      "university": "https://hass.rpi.edu/people/xiye-fan"
+    },
+    "photo": "/assets/portraits/xiye-fan.webp"
+  },
+  {
+    "id": "nick-ferenz",
+    "name": "Nick Ferenz",
+    "links": {
+      "orcid": "https://orcid.org/0009-0000-0144-121X"
+    }
+  },
+  {
+    "id": "thomas-ferguson",
+    "name": "Thomas Macaulay Ferguson",
+    "links": {
+      "university": "https://faculty.rpi.edu/thomas-ferguson",
+      "orcid": "https://orcid.org/0000-0002-6494-1833"
+    },
+    "photo": "/assets/portraits/thomas-ferguson.webp"
+  },
+  {
+    "id": "melvin-fitting",
+    "name": "Melvin Fitting",
+    "links": {
+      "university": "https://www.gc.cuny.edu/people/melvin-fitting"
+    }
+  },
+  {
+    "id": "leonard-fowler",
+    "name": "Leonard Fowler",
+    "links": {
+      "thesis": "https://opensiuc.lib.siu.edu/theses/3508/"
+    }
+  },
+  {
+    "id": "ethan-gertler",
+    "name": "Ethan Gertler",
+    "links": {
+      "publications": "https://www.csauthors.net/ethan-gertler/"
+    }
+  },
+  {
+    "id": "michael-giancola",
+    "name": "Michael Giancola",
+    "links": {
+      "website": "https://mjgiancola.github.io/",
+      "github": "https://github.com/mjgiancola",
+      "orcid": "https://orcid.org/0000-0002-7194-5082",
+      "scholar": "https://scholar.google.com/citations?user=jLS7LmUAAAAJ",
+      "linkedin": "https://linkedin.com/in/mjgiancola"
+    },
+    "photo": "/assets/portraits/michael-giancola.png"
+  },
+  {
+    "id": "naveen-sundar-govindarajulu",
+    "name": "Naveen Sundar Govindarajulu",
+    "links": {
+      "github": "https://github.com/naveensundarg",
+      "publications": "https://ijcai.org/authors/naveen-sundar-govindarajulu/"
+    }
+  },
+  {
+    "id": "jitka-kadlecikova",
+    "name": "Jitka Kadlečíková",
+    "links": {
+      "orcid": "https://orcid.org/0009-0009-8048-495X"
+    },
+    "photo": "/assets/portraits/jitka-kadlecikova.webp"
+  },
+  {
+    "id": "armin-karic",
+    "name": "Armin Karic",
+    "links": {
+      "project": "https://www.cs.albany.edu/~patrey/ICSI499/DemoScheduleFA2024.html"
+    }
+  },
+  {
+    "id": "shay-logan",
+    "name": "Shay Logan",
+    "links": {
+      "university": "https://www.k-state.edu/philos/about/people/faculty/Logan.html",
+      "philpeople": "https://philpeople.org/profiles/shay-logan"
+    }
+  },
+  {
+    "id": "ana-milanova",
+    "name": "Ana Milanova",
+    "links": {
+      "website": "https://milana2.github.io/cs-webpage/",
+      "university": "https://faculty.rpi.edu/ana-milanova"
+    },
+    "photo": "https://faculty.rpi.edu/sites/default/files/2021-12/Milanova_crop.jpg"
+  },
+  {
+    "id": "james-oswald",
+    "name": "James Oswald",
+    "links": {
+      "website": "https://jamesoswald.dev/",
+      "github": "https://github.com/James-Oswald",
+      "orcid": "https://orcid.org/0000-0003-1195-4793",
+      "scholar": "https://scholar.google.com/citations?user=2AOWZDUAAAAJ",
+      "linkedin": "https://www.linkedin.com/in/james-t-oswald"
+    },
+    "photo": "/assets/portraits/james-oswald.webp"
+  },
+  {
+    "id": "elisangela-ramirez-camara",
+    "name": "Elisángela Ramírez Cámara",
+    "links": {
+      "university": "https://filosoficas.unam.mx/sitio/aso-elisaangelaramairezcaamara110"
+    },
+    "photo": "/assets/portraits/elisangela-ramirez-camara.webp"
+  },
+  {
+    "id": "brandon-rozek",
+    "name": "Brandon Rozek",
+    "links": {
+      "website": "https://brandonrozek.com/",
+      "github": "https://github.com/Brandon-Rozek",
+      "orcid": "https://orcid.org/0000-0002-4537-559X"
+    },
+    "photo": "/assets/portraits/brandon-rozek.webp"
+  },
+  {
+    "id": "john-slowik",
+    "name": "John Slowik",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/john-slowik-7a01552b5"
+    }
+  },
+  {
+    "id": "andrew-tedder",
+    "name": "Andrew Tedder",
+    "links": {
+      "website": "https://sites.google.com/view/andrewjtedder/home",
+      "scholar": "https://scholar.google.com/citations?user=m4qjYJ8AAAAJ"
+    },
+    "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=m4qjYJ8AAAAJ&citpid=2"
+  },
+  {
+    "id": "timofey-tylik",
+    "name": "Timofey Tylik",
+    "links": {
+      "orcid": "https://orcid.org/0009-0002-9180-7194"
+    },
+    "photo": "/assets/portraits/timofey-tylik.webp"
+  },
+  {
+    "id": "bram-van-heuveln",
+    "name": "Bram van Heuveln",
+    "links": {
+      "website": "https://homepages.hass.rpi.edu/heuveb/"
+    },
+    "photo": "/assets/portraits/bram-van-heuveln.webp"
+  },
+  {
+    "id": "pietro-vigiani",
+    "name": "Pietro Vigiani",
+    "links": {
+      "website": "https://sites.google.com/sns.it/pietrovigiani",
+      "institute": "https://cs.cas.cz/staff/vigiani/en"
+    },
+    "photo": "/assets/portraits/pietro-vigiani.webp"
+  }
+]

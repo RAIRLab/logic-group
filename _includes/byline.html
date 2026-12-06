@@ -1,0 +1,5 @@
+{%- for speaker_id in include.ids -%}
+  {%- assign person = site.data.speakers | where: "id", speaker_id | first -%}
+  {%- unless forloop.first %} and {% endunless -%}
+  <a href="{{ '/speakers/' | relative_url }}#{{ person.id }}">{{ person.name | escape }}</a>
+{%- endfor -%}

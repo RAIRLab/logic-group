@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#121518">
+  <script src="{{ '/assets/theme.js' | relative_url }}"></script>
+  <title>{% unless page.url == '/' %}{{ page.title | escape }} · {% endunless %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/brand/rair-avatar.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if page.script %}<script defer src="{{ page.script | relative_url }}"></script>{% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <div class="institutional-marks">
+        <a class="brand" href="{{ site.rair_url }}" aria-label="RAIR Lab homepage">
+          <img class="lab-logo wordmark-light" src="{{ '/assets/brand/rair-wordmark.svg' | relative_url }}" width="290" height="92" alt="Rensselaer AI and Reasoning Lab">
+          <img class="lab-logo wordmark-white" src="{{ '/assets/brand/rair-wordmark-white.svg' | relative_url }}" width="290" height="92" alt="Rensselaer AI and Reasoning Lab">
+        </a>
+        <a class="institute" href="https://www.rpi.edu/" aria-label="Rensselaer Polytechnic Institute"><img src="{{ '/assets/brand/rpi-white.svg' | relative_url }}" width="500" height="302" alt="RPI"></a>
+      </div>
+      <a class="lab-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="nav" aria-label="Main">
+        {% for item in site.navigation %}<a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+        <button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></g><path class="moon" d="M20.5 14a9 9 0 0 1-10.6-10.6A9 9 0 1 0 20.5 14Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {% unless page.url == '/' %}<div class="crumb"><a href="{{ '/' | relative_url }}">Home</a> / {{ page.title }}</div>{% endunless %}
+    {{ content }}
+  </main>
+  <footer class="footer"><div class="wrap foot"><span>{{ site.title }}</span><span>Rensselaer Polytechnic Institute · Troy, New York</span></div></footer>
+</body>
+</html>

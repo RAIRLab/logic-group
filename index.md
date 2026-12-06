@@ -1,59 +1,38 @@
 ---
-title: RAIR Lab Logic Group
+title: About
+description: Weekly logic seminars and reading group at Rensselaer Polytechnic Institute in Troy, New York.
+permalink: /
 ---
-
-## About Us
-
-The NY Capital Region Logic group is a weekly gathering at RPI of people in the NY Capital Region interested in the field of logic and related areas such as
-* computational logic
-* philosophical logic
-* logic based ethics
-* automated theorem proving
-* interactive theorem proving
-* automated planning
-* logic based artificial intelligence
-
-[List of Prior Talks](/logic-group/priorTalks)
-
-We hold weekly seminars in which either academic papers or original talks on the above topics are presented to the group. If interested in joining or listening in, please contact us
-at oswalj@rpi.edu.
-
-We generally hold our talks weekly on Wednesdays at 2PM.
-
-## Speakers
-
-<style>
-  .speakers {
-    display: flex;
-    flex-wrap: wrap;
-  }
-  .speaker {
-    margin: 10px;
-    text-align: center;
-  }
-  .speaker img {
-    clip-path: circle();
-  }
-  .speaker a {
-    display: block;
-  }
-</style>
-
-
-<div class="speakers">
-  <div class="speaker"><img src="https://brandonrozek.com/img/avatar.jpg" height="250"><a href="https://brandonrozek.com">Brandon Rozek</a></div>  
-  <div class="speaker"><img src="https://jamesoswald.dev/images/avatar.png" height="250"><a href="https://jamesoswald.dev/">James Oswald</a></div>  
-  <div class="speaker"><img src="https://rair.cogsci.rpi.edu/files/2019/08/Giancola_Headshot-1-180x180.jpg" height="250"><a href="https://mjgiancola.github.io/">Mike Giancola</a></div>
-  <div class="speaker"><img src="https://faculty.rpi.edu/sites/default/files/2021-12/Selmer-Bringsjord.jpg" height="250"><a href="https://homepages.rpi.edu/~brings/">Selmer Bringsjord</a></div>
-  <div class="speaker"><img src="https://www.uno.edu/sites/default/files/inline-images/Shreya-Banerjee.jpg" height="250"><a href= "https://www.linkedin.com/in/shreyabbanerjee/">Shreya Banerjee</a></div>
-  <div class="speaker"><img src="https://faculty.rpi.edu/sites/default/files/2021-12/vanHeuveln_square.jpg" height="250"><a href="https://homepages.hass.rpi.edu/heuveb/">Bram Van Heuveln</a></div>
-  <div class="speaker"><img src="https://faculty.rpi.edu/sites/default/files/2023-11/fergut5_Thomas_Ferguson_Square.jpg" height="250"><a href="https://faculty.rpi.edu/thomas-ferguson">Thomas Ferguson</a></div>
-  <div class="speaker"><img src="https://cybercryptolab.github.io/assets/images/IMG_0046_Kimberly_Cornell.jpg" height="250" width="250" style="object-fit: cover;"><a href="https://www.albany.edu/cehc/faculty/kimberly-cornell">Kimberly Cornell</a></div>
-  <div class="speaker"><img src="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=m4qjYJ8AAAAJ&citpid=2" height="250"><a href="https://sites.google.com/view/andrewjtedder/home">Andrew Tedder</a></div>
-  <div class="speaker"><img src="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=RLYD5ewAAAAJ&citpid=2" height="250"><a href="https://sites.google.com/view/martabilkova/home">Marta Bílková</a></div>
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>John Slowik</p></div>  
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>Armin Karic</p></div>
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>Jitka Kadlecikova</p></div>
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>Elisangela Ramirez-Camara</p></div>
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>Pietro Vigiani</p></div>
+<div class="home-grid">
+  <div>
+    <div class="intro">
+      <h1>{{ site.title }}</h1>
+      <p>We meet at Rensselaer Polytechnic Institute to discuss logic. Each week, a speaker presents original research or leads a discussion of a paper.</p>
+    </div>
+    <section class="topics">
+      <h2>What we discuss</h2>
+      <ul>
+        <li>Computational and philosophical logic</li>
+        <li>Automated and interactive theorem proving</li>
+        <li>Logic-based AI and ethics</li>
+        <li>Automated planning</li>
+      </ul>
+    </section>
+  </div>
+  <aside class="meeting" aria-labelledby="meeting-title">
+    <h2 id="meeting-title">Weekly seminar</h2>
+    <p class="meeting-time">Wednesdays at 2 p.m.</p>
+    <p>Troy, New York · Eastern time</p>
+    <p>To attend or listen in, contact James Oswald at <a href="mailto:oswalj@rpi.edu">oswalj@rpi.edu</a> to confirm the next meeting.</p>
+  </aside>
 </div>
+<section class="recent" aria-labelledby="recent-title">
+  <div class="section-heading"><h2 id="recent-title">Recent talks</h2><a href="{{ '/talks/' | relative_url }}">All talks <span aria-hidden="true">→</span></a></div>
+  {% assign recent_talks = site.data.talks | sort: "date" | reverse %}
+  {% for talk in recent_talks limit:3 %}
+  <article class="recent-row">
+    <time datetime="{{ talk.date }}">{{ talk.date | date: "%b %-d, %Y" }}</time>
+    <div><h3><a href="{{ '/talks/' | relative_url }}#talk-{{ talk.date }}-{{ talk.speakers | first }}">{{ talk.title | escape }}</a></h3><p>{% include byline.html ids=talk.speakers %}</p></div>
+  </article>
+  {% endfor %}
+</section>

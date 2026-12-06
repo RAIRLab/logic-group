@@ -1,6 +1,17 @@
-theme: jekyll-theme-cayman
-
-header_pages:
-  - index.md
-  - priorTalks.md
-  - speakers.md
+title: New York Capital Region Logic Group
+url: https://rairlab.github.io
+baseurl: /logic-group
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: group
+navigation:
+  - { label: About, url: / }
+  - { label: Speakers, url: /speakers/ }
+  - { label: Talks, url: /talks/ }
+  - { label: Labs, url: /labs/ }
+rair_url: https://rairlab.github.io/RAIR-Website/
+cats_url: https://cats-laboratory.github.io/catslab/
+exclude: [README.md]

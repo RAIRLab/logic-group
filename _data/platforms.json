@@ -1,0 +1,54 @@
+{
+  "website": {
+    "label": "Website",
+    "icon": "web"
+  },
+  "orcid": {
+    "label": "ORCID",
+    "icon": "orcid"
+  },
+  "github": {
+    "label": "GitHub",
+    "icon": "github"
+  },
+  "scholar": {
+    "label": "Google Scholar",
+    "icon": "scholar"
+  },
+  "linkedin": {
+    "label": "LinkedIn",
+    "icon": "linkedin"
+  },
+  "university": {
+    "label": "University profile",
+    "icon": "university"
+  },
+  "institute": {
+    "label": "Institute profile",
+    "icon": "university"
+  },
+  "lab": {
+    "label": "Lab",
+    "icon": "university"
+  },
+  "dblp": {
+    "label": "DBLP",
+    "icon": "book"
+  },
+  "thesis": {
+    "label": "Thesis",
+    "icon": "book"
+  },
+  "project": {
+    "label": "Project",
+    "icon": "web"
+  },
+  "philpeople": {
+    "label": "PhilPeople",
+    "icon": "person"
+  },
+  "publications": {
+    "label": "Publications",
+    "icon": "book"
+  }
+}

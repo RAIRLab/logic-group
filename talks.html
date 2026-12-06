@@ -1,0 +1,33 @@
+---
+title: Talks
+description: The Logic Group seminar archive, with dates, speakers, titles, and links to reading and presentation materials.
+permalink: /talks/
+script: /assets/talks.js
+---
+<div class="inside">
+  <div class="intro"><h1>Talks</h1></div>
+  {% assign years = site.data.talks | sort: 'date' | reverse | group_by_exp: 'talk', 'talk.date | slice: 0, 4' %}
+  <form class="filters" id="talk-filters" role="search" hidden>
+    <label>Search talks<input type="search" name="q" placeholder="Title, speaker, or topic"></label>
+    <label>Speaker<select name="speaker"><option value="">All speakers</option>{% for speaker in site.data.speakers %}<option value="{{ speaker.id }}">{{ speaker.name | escape }}</option>{% endfor %}</select></label>
+    <button type="reset">Clear</button>
+  </form>
+  <nav class="year-nav" aria-label="Talks by year">{% for year in years %}<a href="#year-{{ year.name }}" data-year-link="{{ year.name }}">{{ year.name }}</a>{% endfor %}</nav>
+  <p id="talk-count" class="result-count" role="status"></p>
+  {% for year in years %}
+  <section class="talk-year" data-year="{{ year.name }}" aria-labelledby="year-{{ year.name }}">
+    <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
+    <table class="talk-table" aria-labelledby="year-{{ year.name }}">
+      <thead><tr><th scope="col">Date</th><th scope="col">Talk</th><th scope="col">Speaker</th></tr></thead>
+      <tbody>{% for talk in year.items %}
+        <tr id="talk-{{ talk.date }}-{{ talk.speakers | first }}" data-speakers="{{ talk.speakers | join: ' ' }}">
+          <td><time datetime="{{ talk.date }}">{{ talk.date | date: "%b %-d" }}</time></td>
+          <th scope="row">{% if talk.url %}<a href="{{ talk.url | escape }}">{{ talk.title | escape }}</a>{% else %}{{ talk.title | escape }}{% endif %}
+          {% if talk.notes %}<div class="talk-notes">{{ talk.notes | markdownify }}</div>{% endif %}</th>
+          <td>{% include byline.html ids=talk.speakers %}</td>
+        </tr>
+      {% endfor %}</tbody>
+    </table>
+  </section>
+  {% endfor %}
+</div>

@@ -1,30 +1,38 @@
-## Speakers
-
-<style>
-  .speakers {
-    display: flex;
-    flex-wrap: wrap;
-  }
-  .speaker {
-    margin: 10px;
-    text-align: center;
-  }
-  .speaker img {
-    clip-path: circle();
-  }
-  .speaker a {
-    display: block;
-  }
-</style>
-
-
-<div class="speakers">
-  <div class="speaker"><img src="https://brandonrozek.com/img/avatar.jpg" height="250"><a href="https://brandonrozek.com">Brandon Rozek</a></div>  
-  <div class="speaker"><img src="https://media.licdn.com/dms/image/C4D03AQEEdZTpdWjdmg/profile-displayphoto-shrink_400_400/0/1649480269454?e=1722470400&v=beta&t=sC9HGIAyunijuWW0F0PccOuXPS-W295QywF6cdBl20A" height="250"><a href="https://jamesoswald.dev/">James Oswald</a></div>  
-  <div class="speaker"><img src="https://rair.cogsci.rpi.edu/files/2019/08/Giancola_Headshot-1-180x180.jpg" height="250"><a href="https://mjgiancola.github.io/">Mike Giancola</a></div>
-  <div class="speaker"><img src="https://faculty.rpi.edu/sites/default/files/2021-12/Selmer-Bringsjord.jpg" height="250"><a href="https://homepages.rpi.edu/~brings/">Selmer Bringsjord</a></div>
-  <div class="speaker"><img src="https://www.uno.edu/sites/default/files/inline-images/Shreya-Banerjee.jpg" height="250"><a href= "https://www.linkedin.com/in/shreyabbanerjee/">Shreya Banerjee</a></div>
-  <div class="speaker"><img src="https://faculty.rpi.edu/sites/default/files/2021-12/vanHeuveln_square.jpg" height="250"><a href="https://homepages.hass.rpi.edu/heuveb/">Bram Van Heuveln</a></div>
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>John Slowik</p></div>  
-  <div class="speaker"><img src="https://raw.githubusercontent.com/RAIRLab/logic-group/main/robot.webp" height="250" width="250"><p>Armin Karic</p></div>  
+---
+title: Speakers
+description: Speakers at the New York Capital Region Logic Group, with academic profiles and seminar talks.
+permalink: /speakers/
+script: /assets/portraits.js
+---
+<div class="inside">
+  <div class="intro"><h1>Speakers</h1></div>
+  <table class="member-table" aria-label="Logic Group speakers">
+    <colgroup><col class="photo-column"><col class="name-column"><col></colgroup>
+    <thead><tr><th scope="col">Photo</th><th scope="col">Speaker</th><th scope="col">Links</th></tr></thead>
+    <tbody>
+    {% for speaker in site.data.speakers %}
+      {% assign given_talks = site.data.talks | where_exp: "talk", "talk.speakers contains speaker.id" %}
+      <tr id="{{ speaker.id }}">
+        <td>
+          {% if speaker.photo %}
+            {% if speaker.photo contains '://' %}{% assign photo = speaker.photo %}{% else %}{% assign photo = speaker.photo | relative_url %}{% endif %}
+            <img class="member-photo" src="{{ photo | escape }}" alt="" width="80" height="80" loading="lazy">
+          {% endif %}
+        </td>
+        <th scope="row">{{ speaker.name | escape }}
+          <span class="member-role"><a href="{{ '/talks/' | relative_url }}?speaker={{ speaker.id }}">{{ given_talks.size }} {% if given_talks.size == 1 %}talk{% else %}talks{% endif %}</a></span>
+        </th>
+        <td><div class="profiles">
+          {% for profile in speaker.links %}
+            {% assign platform_key = profile[0] %}
+            {% assign platform = site.data.platforms[platform_key] %}
+            <a href="{{ profile[1] | escape }}" aria-label="{{ speaker.name | escape }} · {{ platform.label }}">
+              <svg class="platform-icon" aria-hidden="true" viewBox="0 0 24 24"><use href="{{ '/assets/platforms.svg' | relative_url }}#{{ platform.icon }}"></use></svg>{{ platform.label }}
+            </a>
+          {% endfor %}
+        </div></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
 </div>

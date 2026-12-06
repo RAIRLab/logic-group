@@ -1,0 +1,611 @@
+[
+  {
+    "date": "2026-04-08",
+    "speakers": [
+      "ana-milanova"
+    ],
+    "title": "EggSynt: Bottom-up Divide-and-Conquer Synthesis Using Equality Saturation"
+  },
+  {
+    "date": "2026-02-25",
+    "speakers": [
+      "xiye-fan"
+    ],
+    "title": "Logic Universalism: a Review on Logic & Psychology of Reasoning"
+  },
+  {
+    "date": "2026-01-28",
+    "speakers": [
+      "shay-logan"
+    ],
+    "title": "Variable Sharing for the Rest"
+  },
+  {
+    "date": "2025-12-10",
+    "speakers": [
+      "selmer-bringsjord"
+    ],
+    "title": "Are All Rigorous Disciplines Reducible to Logic? Yes — But"
+  },
+  {
+    "date": "2025-11-12",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Suszko-Style Reductions Through RNMatrices"
+  },
+  {
+    "date": "2025-09-24",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Automatically Verifying Functional Equivalence of Programs"
+  },
+  {
+    "date": "2025-04-23",
+    "speakers": [
+      "james-oswald",
+      "brandon-rozek"
+    ],
+    "title": "Lean 4 as a Programming Language and Theorem Prover"
+  },
+  {
+    "date": "2025-04-16",
+    "speakers": [
+      "bradley-allen"
+    ],
+    "title": "Chain-of-Verification-and-Refutation: bilateral factuality assessment using large language models"
+  },
+  {
+    "date": "2025-04-09",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "A Family of Epistemic Logics of Zero Knowledge Proof"
+  },
+  {
+    "date": "2025-04-02",
+    "speakers": [
+      "selmer-bringsjord"
+    ],
+    "title": "Gödel in 60 Seconds"
+  },
+  {
+    "date": "2025-03-26",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "What can go into a classical planning model?"
+  },
+  {
+    "date": "2025-03-19",
+    "speakers": [
+      "leonard-fowler"
+    ],
+    "title": "The V-generic filter is in Meinong's Jungle, and that's ok"
+  },
+  {
+    "date": "2025-03-12",
+    "speakers": [
+      "jitka-kadlecikova"
+    ],
+    "title": "Asymmetric Consequence Relations and Many-Valued Semantics"
+  },
+  {
+    "date": "2025-02-19",
+    "speakers": [
+      "melvin-fitting"
+    ],
+    "title": "Simple Tableaus for Simple Logics"
+  },
+  {
+    "date": "2025-02-05",
+    "speakers": [
+      "konstantine-arkoudas"
+    ],
+    "title": "Athena: Recent Advances in Higher-Order Logic Embeddings and LLMs for Proof Validation"
+  },
+  {
+    "date": "2025-01-29",
+    "speakers": [
+      "timofey-tylik"
+    ],
+    "title": "Real Recursive Functions and Their Hierarchy"
+  },
+  {
+    "date": "2024-12-04",
+    "speakers": [
+      "brandon-rozek",
+      "james-oswald"
+    ],
+    "title": "An Introduction to Situation Calculus"
+  },
+  {
+    "date": "2024-11-20",
+    "speakers": [
+      "jitka-kadlecikova"
+    ],
+    "title": "A Unification of Asymmetric Consequences: Part II"
+  },
+  {
+    "date": "2024-11-13",
+    "speakers": [
+      "marta-bilkova"
+    ],
+    "title": "Group Epistemics, (Co-)algebraically"
+  },
+  {
+    "date": "2024-10-30",
+    "speakers": [
+      "jitka-kadlecikova"
+    ],
+    "title": "A Unification of Asymmetric Consequences: Part I"
+  },
+  {
+    "date": "2024-10-16",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Alternate Theories of Uncertainty: Dempster-Shafer and Possibility Theory"
+  },
+  {
+    "date": "2024-10-09",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "A Modal Logic of Optimality"
+  },
+  {
+    "date": "2024-10-02",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Qua, Per Se, and Other Topic-Theoretic Operators II"
+  },
+  {
+    "date": "2024-09-25",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Qua, Per Se, and Other Topic-Theoretic Operators I"
+  },
+  {
+    "date": "2024-09-18",
+    "speakers": [
+      "nick-ferenz"
+    ],
+    "title": "γ and first-order relevant logics"
+  },
+  {
+    "date": "2024-04-17",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Formal Measures of General Machine Intelligence"
+  },
+  {
+    "date": "2024-04-10",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Proof Techniques in Modal Logic III"
+  },
+  {
+    "date": "2024-04-03",
+    "speakers": [
+      "andrew-tedder"
+    ],
+    "title": "Three Flavours of the Relevance Criterion: A Tutorial on Relevant Logics"
+  },
+  {
+    "date": "2024-03-27",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "CryptoSolve: A Tool for the Analysis of Cryptographic Modes of Operation"
+  },
+  {
+    "date": "2024-03-20",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Proof Techniques in Modal Logic II"
+  },
+  {
+    "date": "2024-03-13",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Proof Techniques in Modal Logic I"
+  },
+  {
+    "date": "2024-03-01",
+    "speakers": [
+      "michael-giancola"
+    ],
+    "title": "Reflections on the DARPA XAI Program & Life @ CRA"
+  },
+  {
+    "date": "2024-02-14",
+    "speakers": [
+      "pietro-vigiani"
+    ],
+    "title": "Explicit and Implicit Belief in FDE with Strict Implication"
+  },
+  {
+    "date": "2024-02-07",
+    "speakers": [
+      "elisangela-ramirez-camara"
+    ],
+    "title": "Connexive logic: An Introduction"
+  },
+  {
+    "date": "2024-01-31",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Planning under Qualitative Uncertainty -- Initial Thoughts"
+  },
+  {
+    "date": "2024-01-31",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Universal intelligence in the arithmetic hierarchy"
+  },
+  {
+    "date": "2024-01-24",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Spectra: STRIPS-Inspired AI Planner based on Automated Reasoning"
+  },
+  {
+    "date": "2024-01-10",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Introductory Modal Logic in Lean 4 Part 2"
+  },
+  {
+    "date": "2023-12-13",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Introductory Modal Logic in Lean 4 Part 1"
+  },
+  {
+    "date": "2023-12-06",
+    "speakers": [
+      "ethan-gertler"
+    ],
+    "title": "Logic of Python"
+  },
+  {
+    "date": "2023-11-29",
+    "speakers": [
+      "jitka-kadlecikova"
+    ],
+    "title": "Towards an Ethically Sensitive Logic"
+  },
+  {
+    "date": "2023-11-15",
+    "speakers": [
+      "kimberly-cornell"
+    ],
+    "title": "On Forward Closure and the Finite Variant Property"
+  },
+  {
+    "date": "2023-11-08",
+    "speakers": [
+      "armin-karic"
+    ],
+    "title": "Abstract Nonsense",
+    "notes": "Category Theory"
+  },
+  {
+    "date": "2023-11-01",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Universal Intelligence, A formal definition of general machine intelligence",
+    "notes": "Paper by Shane Legg and Marcus Hutter"
+  },
+  {
+    "date": "2023-10-25",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Introduction to Goal Recognition as Planning",
+    "notes": "Literature Review"
+  },
+  {
+    "date": "2023-10-18",
+    "speakers": [
+      "brandon-rozek",
+      "james-oswald"
+    ],
+    "title": "RAIR Lab Software Overview",
+    "notes": "Workshop"
+  },
+  {
+    "date": "2023-10-04",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Syntactic AC Unification",
+    "notes": "Ongoing Research"
+  },
+  {
+    "date": "2023-09-27",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "An Introduction to Non-Axiomatic Logic and Some Quantification",
+    "url": "https://docs.google.com/presentation/d/1220Cr_vSXYqjmgbsmLv0fBPKzhzGzioqNhbmU9vP0SE/edit?usp=sharing"
+  },
+  {
+    "date": "2023-09-20",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Topic-Theoretic Intensional Logics and Their Rivals: Part 2"
+  },
+  {
+    "date": "2023-09-13",
+    "speakers": [
+      "thomas-ferguson"
+    ],
+    "title": "Topic-Theoretic Intensional Logics and Their Rivals: Part 1"
+  },
+  {
+    "date": "2023-09-06",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Hierarchical Reinforcement Learning under Partial Observability with a Discovery Planning Model"
+  },
+  {
+    "date": "2023-09-06",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Large Language Models as Planning Domain Generators"
+  },
+  {
+    "date": "2023-05-10",
+    "speakers": [
+      "naveen-sundar-govindarajulu"
+    ],
+    "title": "ShadowProver"
+  },
+  {
+    "date": "2023-05-03",
+    "speakers": [
+      "armin-karic"
+    ],
+    "title": "Boyer-Moore: A Washing Machine for QED",
+    "notes": "Featuring [ACL2](https://en.wikipedia.org/wiki/ACL2)"
+  },
+  {
+    "date": "2023-04-12",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "An Introduction to Linear Temporal Logic",
+    "url": "https://github.com/James-Oswald/linear_temporal_logic"
+  },
+  {
+    "date": "2023-03-29",
+    "speakers": [
+      "bram-van-heuveln"
+    ],
+    "title": "Existential Graphs: An Overview"
+  },
+  {
+    "date": "2023-03-22",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Automated Theorem Proving with TPTP",
+    "url": "https://github.com/Brandon-Rozek/TPTP-Examples",
+    "notes": "Workshop"
+  },
+  {
+    "date": "2023-03-15",
+    "speakers": [
+      "michael-giancola"
+    ],
+    "title": "Reasoning with Cognitive Likelihood for Artificially-Intelligent Agents: Formalization & Implementation",
+    "notes": "Candidacy Preview"
+  },
+  {
+    "date": "2023-03-01",
+    "speakers": [
+      "selmer-bringsjord"
+    ],
+    "title": "A Cognitive Calculi for Attention-and-Perception: APCC*",
+    "notes": "Ongoing Research"
+  },
+  {
+    "date": "2023-02-22",
+    "speakers": [
+      "michael-giancola"
+    ],
+    "title": "Distributed, Decentralized, and Democratized Artificial Intelligence",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0040162518302920",
+    "notes": "Paper by Gabriel Axel Montes and Ben Goertzel."
+  },
+  {
+    "date": "2023-02-15",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "A Fuzzy Description Logic",
+    "url": "http://www.umbertostraccia.it/cs/download/papers/AAAI98/AAAI98.pdf",
+    "notes": "Paper by Umberto Straccia"
+  },
+  {
+    "date": "2023-02-08",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Interactive Theorem Proving with Lean Part 2",
+    "url": "https://brandonrozek.com/blog/lean3-tutorial",
+    "notes": "Workshop"
+  },
+  {
+    "date": "2023-02-01",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Interactive Theorem Proving with Lean Part 1",
+    "url": "https://brandonrozek.com/blog/lean3-tutorial",
+    "notes": "Workshop"
+  },
+  {
+    "date": "2022-12-08",
+    "speakers": [
+      "armin-karic"
+    ],
+    "title": "Compiling to Axioms"
+  },
+  {
+    "date": "2022-11-02",
+    "speakers": [
+      "michael-giancola"
+    ],
+    "title": "Axiomatic Thinking, Identity of Proofs and the Quest for an Intensional Proof-Theoretic Semantics",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-77657-2_8",
+    "notes": "Paper by Peter Schroeder-Heister"
+  },
+  {
+    "date": "2022-10-26",
+    "speakers": [
+      "shreya-banerjee"
+    ],
+    "title": "Psychometric AI"
+  },
+  {
+    "date": "2022-10-19",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Evaluation of the Moral Permissibility of Action Plans",
+    "url": "https://gki.informatik.uni-freiburg.de/papers/lindner-etal-aij2020.pdf",
+    "notes": "Paper by Felix Lindner, Robert Mattmuller, and Bernhard Nebel"
+  },
+  {
+    "date": "2022-09-14",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Planning Modulo Theories: Extending the Planning Paradigm",
+    "url": "https://www.aaai.org/ocs/index.php/ICAPS/ICAPS12/paper/viewFile/4693/4715",
+    "notes": "Paper by Peter Gregory, Derek Long, Maria Fox, and J. Christopher Beck."
+  },
+  {
+    "date": "2022-09-07",
+    "speakers": [
+      "michael-giancola"
+    ],
+    "title": "Braid: Weaving Symbolic and Neural Knowledge into Coherent Logical Explanations",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/21333",
+    "notes": "Paper by Aditya Kalyanpur Tom Breloff, and David Ferrucci"
+  },
+  {
+    "date": "2022-08-17",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "PERI.2 Goes to PreSchool and Beyond, in Search of AGI",
+    "url": "http://kryten.mm.rpi.edu/PERI2GoesToPreSchoolAGI2022.pdf",
+    "notes": "Paper by Selmer Bringsjord et al."
+  },
+  {
+    "date": "2022-08-10",
+    "speakers": [
+      "selmer-bringsjord"
+    ],
+    "title": "Logic in the documentary film “President”"
+  },
+  {
+    "date": "2022-08-03",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Coming Up with Good Excuses: What To Do When No Plan Can be Found",
+    "url": "https://www.aaai.org/ocs/index.php/ICAPS/ICAPS10/paper/viewFile/1453/1532",
+    "notes": "Paper by Moritz Gobelbecker, et al."
+  },
+  {
+    "date": "2022-07-27",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "Free Will - Even For Robots",
+    "url": "http://jmc.stanford.edu/articles/freewill/freewill.pdf",
+    "notes": "Paper by John McCarthy"
+  },
+  {
+    "date": "2022-06-28",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "Landmark-based heuristic online contingent planning",
+    "url": "https://link.springer.com/article/10.1007/s10458-018-9389-9",
+    "notes": "Paper by Shlomi Maliah, Guy Shani, and Ronen L. Brafman"
+  },
+  {
+    "date": "2022-06-20",
+    "speakers": [
+      "shreya-banerjee"
+    ],
+    "title": "Psychometric AI"
+  },
+  {
+    "date": "2022-06-07",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "A Net Structure for Semantic Information Storage, Deduction and Retrieval",
+    "url": "https://www.ijcai.org/Proceedings/71/Papers/047.pdf",
+    "notes": "Paper by Stuart C. Shapiro"
+  },
+  {
+    "date": "2022-06-01",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "AI Planning Annotation for Sample Efficient Reinforcement Learning",
+    "url": "https://arxiv.org/pdf/2203.00669",
+    "notes": "Paper by Junkyu Lee, et al."
+  },
+  {
+    "date": "2022-05-24",
+    "speakers": [
+      "john-slowik"
+    ],
+    "title": "Artificial Intelligent Agents Go to School",
+    "url": "https://drive.google.com/file/d/1YaZdRZ4SZL1A17ckJOcOTpn6y2lulpOi/view?usp=sharing",
+    "notes": "Paper by Sergei Nirenburg, Jesse English, and Marjorie McShane"
+  },
+  {
+    "date": "2022-05-18",
+    "speakers": [
+      "james-oswald"
+    ],
+    "title": "The Tractability of Subsumption in Frame-Based Description Languages",
+    "url": "https://aaai.org/Papers/AAAI/1984/AAAI84-036.pdf",
+    "notes": "Paper by Ronald Brachman and Hector Levesque."
+  },
+  {
+    "date": "2022-05-11",
+    "speakers": [
+      "brandon-rozek"
+    ],
+    "title": "The Power of Waiting in Social Laws",
+    "url": "https://icaps21.icaps-conference.org/workshops/KEPS/Papers/KEPS_2021_paper_14.pdf",
+    "notes": "Paper by Alexander Tuisov, Alexander Shleyfman, and Erez Karpas"
+  }
+]
