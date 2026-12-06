@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-10-21",
+    "speakers": [
+      "bram-van-heuveln"
+    ],
+    "title": "Seminar with Bram van Heuveln",
+    "notes": "Proposed topic: a demonstration of Hyperproof and heterogeneous reasoning."
+  },
+  {
+    "date": "2026-10-14",
+    "speakers": [
+      "jacob-coleman"
+    ],
+    "title": "Truthmakers and entailment",
+    "notes": "Announced topic."
+  },
+  {
     "date": "2026-04-08",
     "speakers": [
       "ana-milanova"

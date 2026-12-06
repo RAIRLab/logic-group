@@ -7,6 +7,15 @@ script: /assets/talks.js
 <div class="inside">
   <div class="intro"><h1>Talks</h1></div>
   {% assign years = site.data.talks | sort: 'date' | reverse | group_by_exp: 'talk', 'talk.date | slice: 0, 4' %}
+  <details class="fall-program" id="fall-2026-program">
+    <summary>Fall 2026 workshops, readings, and related colloquia</summary>
+    {% for group in site.data.fall_2026_program %}
+    <h2>{{ group.heading | escape }}</h2>
+    <ul class="program-list">{% for event in group.events %}
+      <li><time datetime="{{ event.date }}">{{ event.date | date: "%b %-d" }}</time><div>{{ event.title | escape }}{% if event.detail %}<small>{{ event.detail | escape }}</small>{% endif %}</div></li>
+    {% endfor %}</ul>
+    {% endfor %}
+  </details>
   <form class="filters" id="talk-filters" role="search" hidden>
     <label>Search talks<input type="search" name="q" placeholder="Title, speaker, or topic"></label>
     <label>Speaker<select name="speaker"><option value="">All speakers</option>{% for speaker in site.data.speakers %}<option value="{{ speaker.id }}">{{ speaker.name | escape }}</option>{% endfor %}</select></label>

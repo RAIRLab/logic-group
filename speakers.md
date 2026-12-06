@@ -33,6 +33,7 @@ script: /assets/portraits.js
       <li id="{{ speaker.id }}">
         <img class="speaker-photo" src="{{ photo | escape }}" data-fallback="{{ fallback }}" alt="" width="250" height="250" loading="lazy">
         <h2>{{ speaker.name | escape }}</h2>
+        <p class="speaker-position"><span>{{ speaker.role | escape }}</span><span>{{ speaker.affiliation | escape }}</span></p>
         <a class="speaker-talks" href="{{ '/talks/' | relative_url }}?speaker={{ speaker.id }}" aria-label="View talks by {{ speaker.name | escape }}">View talks</a>
         <div class="profiles">
           {% for profile in speaker.links %}

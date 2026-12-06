@@ -9,7 +9,9 @@
       "github": "https://github.com/bradleypallen/",
       "linkedin": "https://www.linkedin.com/in/bpallen"
     },
-    "photo": "/assets/portraits/bradley-allen.jpg"
+    "photo": "/assets/portraits/bradley-allen.jpg",
+    "role": "Researcher, Intelligent Data Engineering Lab",
+    "affiliation": "University of Amsterdam"
   },
   {
     "id": "konstantine-arkoudas",
@@ -17,7 +19,9 @@
     "links": {
       "website": "https://people.csail.mit.edu/kostas/"
     },
-    "photo": "https://kinit.sk/wp-content/uploads/2026/10/arkoudas-konstantine.png"
+    "photo": "https://kinit.sk/wp-content/uploads/2026/10/arkoudas-konstantine.png",
+    "role": "Research Consultant",
+    "affiliation": "Kempelen Institute of Intelligent Technologies"
   },
   {
     "id": "shreya-banerjee",
@@ -27,7 +31,9 @@
       "dblp": "https://dblp.org/pid/169/2074-1.html",
       "linkedin": "https://www.linkedin.com/in/shreyabbanerjee/"
     },
-    "photo": "https://cdn.prod.website-files.com/6a05cd47ac20481315e10a39/6a0610d25d476a9add9765f1_Banerjee.jpeg"
+    "photo": "https://cdn.prod.website-files.com/6a05cd47ac20481315e10a39/6a0610d25d476a9add9765f1_Banerjee.jpeg",
+    "role": "Assistant Professor of Computer Science",
+    "affiliation": "LSU New Orleans"
   },
   {
     "id": "marta-bilkova",
@@ -36,7 +42,9 @@
       "website": "https://sites.google.com/view/martabilkova/home",
       "scholar": "https://scholar.google.com/citations?user=RLYD5ewAAAAJ"
     },
-    "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=RLYD5ewAAAAJ&citpid=2"
+    "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=RLYD5ewAAAAJ&citpid=2",
+    "role": "Senior Researcher",
+    "affiliation": "Institute of Computer Science, Czech Academy of Sciences"
   },
   {
     "id": "selmer-bringsjord",
@@ -46,7 +54,19 @@
       "university": "https://faculty.rpi.edu/selmer-bringsjord",
       "orcid": "https://orcid.org/0000-0002-5700-1990"
     },
-    "photo": "/assets/portraits/selmer-bringsjord.webp"
+    "photo": "/assets/portraits/selmer-bringsjord.webp",
+    "role": "Professor of Cognitive Science and Director of the RAIR Lab",
+    "affiliation": "Rensselaer Polytechnic Institute"
+  },
+  {
+    "id": "jacob-coleman",
+    "name": "Jacob Coleman",
+    "links": {
+      "university": "https://philosophy.ucdavis.edu/people/jacob-coleman",
+      "lab": "https://llemmma.github.io/"
+    },
+    "role": "Graduate Student in Philosophy",
+    "affiliation": "University of California, Davis"
   },
   {
     "id": "kimberly-cornell",
@@ -55,7 +75,9 @@
       "university": "https://www.albany.edu/cehc/faculty/kimberly-cornell",
       "lab": "https://cybercryptolab.github.io/"
     },
-    "photo": "/assets/portraits/kimberly-cornell.jpg"
+    "photo": "/assets/portraits/kimberly-cornell.jpg",
+    "role": "Assistant Professor",
+    "affiliation": "University at Albany, SUNY"
   },
   {
     "id": "xiye-fan",
@@ -63,14 +85,19 @@
     "links": {
       "university": "https://hass.rpi.edu/people/xiye-fan"
     },
-    "photo": "/assets/portraits/xiye-fan.webp"
+    "photo": "/assets/portraits/xiye-fan.webp",
+    "role": "Ph.D. Student in Cognitive Science",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "nick-ferenz",
     "name": "Nick Ferenz",
     "links": {
-      "orcid": "https://orcid.org/0009-0000-0144-121X"
-    }
+      "orcid": "https://orcid.org/0009-0000-0144-121X",
+      "university": "https://researchportal.ulisboa.pt/en/persons/nicholas-james-ferenz/"
+    },
+    "role": "Assistant Researcher in Philosophy",
+    "affiliation": "University of Lisbon"
   },
   {
     "id": "thomas-ferguson",
@@ -79,7 +106,9 @@
       "university": "https://faculty.rpi.edu/thomas-ferguson",
       "orcid": "https://orcid.org/0000-0002-6494-1833"
     },
-    "photo": "/assets/portraits/thomas-ferguson.webp"
+    "photo": "/assets/portraits/thomas-ferguson.webp",
+    "role": "Associate Professor of Cognitive Science",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "melvin-fitting",
@@ -87,7 +116,9 @@
     "links": {
       "university": "https://www.gc.cuny.edu/people/melvin-fitting"
     },
-    "photo": "https://sartemov.ws.gc.cuny.edu/files/2023/01/Fitting-1200x1372.jpg"
+    "photo": "https://sartemov.ws.gc.cuny.edu/files/2023/01/Fitting-1200x1372.jpg",
+    "role": "Professor Emeritus of Computer Science, Mathematics, and Philosophy",
+    "affiliation": "CUNY Graduate Center"
   },
   {
     "id": "leonard-fowler",
@@ -95,7 +126,9 @@
     "links": {
       "thesis": "https://opensiuc.lib.siu.edu/theses/3508/"
     },
-    "photo": "https://smss.siu.edu/_common/images/grad-students/fowler.jpg"
+    "photo": "https://smss.siu.edu/_common/images/grad-students/fowler.jpg",
+    "role": "M.S. in Mathematics (2026)",
+    "affiliation": "Southern Illinois University Carbondale"
   },
   {
     "id": "michael-giancola",
@@ -107,7 +140,9 @@
       "scholar": "https://scholar.google.com/citations?user=jLS7LmUAAAAJ",
       "linkedin": "https://linkedin.com/in/mjgiancola"
     },
-    "photo": "/assets/portraits/michael-giancola.png"
+    "photo": "/assets/portraits/michael-giancola.png",
+    "role": "Lead Generative AI Engineer",
+    "affiliation": "MITRE"
   },
   {
     "id": "naveen-sundar-govindarajulu",
@@ -116,7 +151,9 @@
       "github": "https://github.com/naveensundarg",
       "publications": "https://ijcai.org/authors/naveen-sundar-govindarajulu/"
     },
-    "photo": "/assets/portraits/naveen-sundar-govindarajulu.webp"
+    "photo": "/assets/portraits/naveen-sundar-govindarajulu.webp",
+    "role": "Machine Learning Engineer",
+    "affiliation": "Meta"
   },
   {
     "id": "jitka-kadlecikova",
@@ -124,7 +161,9 @@
     "links": {
       "orcid": "https://orcid.org/0009-0009-8048-495X"
     },
-    "photo": "/assets/portraits/jitka-kadlecikova.webp"
+    "photo": "/assets/portraits/jitka-kadlecikova.webp",
+    "role": "Ph.D. Candidate in Cognitive Science",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "armin-karic",
@@ -132,7 +171,9 @@
     "links": {
       "project": "https://www.cs.albany.edu/~patrey/ICSI499/DemoScheduleFA2024.html"
     },
-    "photo": "/assets/portraits/armin-karic.jpg"
+    "photo": "/assets/portraits/armin-karic.jpg",
+    "role": "M.S. Student",
+    "affiliation": "University at Albany, SUNY"
   },
   {
     "id": "shay-logan",
@@ -141,7 +182,9 @@
       "university": "https://www.k-state.edu/philos/about/people/faculty/Logan.html",
       "philpeople": "https://philpeople.org/profiles/shay-logan"
     },
-    "photo": "https://www.k-state.edu/philos/images/shay%20logan.jpg"
+    "photo": "https://www.k-state.edu/philos/images/shay%20logan.jpg",
+    "role": "Professor of Philosophy",
+    "affiliation": "Kansas State University"
   },
   {
     "id": "ana-milanova",
@@ -150,7 +193,9 @@
       "website": "https://milana2.github.io/cs-webpage/",
       "university": "https://faculty.rpi.edu/ana-milanova"
     },
-    "photo": "https://faculty.rpi.edu/sites/default/files/2021-12/Milanova_crop.jpg"
+    "photo": "https://faculty.rpi.edu/sites/default/files/2021-12/Milanova_crop.jpg",
+    "role": "Professor of Computer Science",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "james-oswald",
@@ -162,7 +207,9 @@
       "scholar": "https://scholar.google.com/citations?user=2AOWZDUAAAAJ",
       "linkedin": "https://www.linkedin.com/in/james-t-oswald"
     },
-    "photo": "/assets/portraits/james-oswald.webp"
+    "photo": "/assets/portraits/james-oswald.webp",
+    "role": "Ph.D. Candidate in Computer Science",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "elisangela-ramirez-camara",
@@ -170,7 +217,9 @@
     "links": {
       "university": "https://filosoficas.unam.mx/sitio/aso-elisaangelaramairezcaamara110"
     },
-    "photo": "/assets/portraits/elisangela-ramirez-camara.webp"
+    "photo": "/assets/portraits/elisangela-ramirez-camara.webp",
+    "role": "Philosophy Researcher",
+    "affiliation": "National Autonomous University of Mexico"
   },
   {
     "id": "brandon-rozek",
@@ -180,14 +229,18 @@
       "github": "https://github.com/Brandon-Rozek",
       "orcid": "https://orcid.org/0000-0002-4537-559X"
     },
-    "photo": "/assets/portraits/brandon-rozek.webp"
+    "photo": "/assets/portraits/brandon-rozek.webp",
+    "role": "Applied Scientist",
+    "affiliation": "Amazon Web Services"
   },
   {
     "id": "john-slowik",
     "name": "John Slowik",
     "links": {
       "linkedin": "https://www.linkedin.com/in/john-slowik-7a01552b5"
-    }
+    },
+    "role": "Ph.D. Student",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "andrew-tedder",
@@ -196,7 +249,9 @@
       "website": "https://sites.google.com/view/andrewjtedder/home",
       "scholar": "https://scholar.google.com/citations?user=m4qjYJ8AAAAJ"
     },
-    "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=m4qjYJ8AAAAJ&citpid=2"
+    "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=m4qjYJ8AAAAJ&citpid=2",
+    "role": "Research Fellow in Philosophy",
+    "affiliation": "Ruhr University Bochum"
   },
   {
     "id": "timofey-tylik",
@@ -204,7 +259,9 @@
     "links": {
       "orcid": "https://orcid.org/0009-0002-9180-7194"
     },
-    "photo": "/assets/portraits/timofey-tylik.webp"
+    "photo": "/assets/portraits/timofey-tylik.webp",
+    "role": "M.S. Student in Mathematics",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "bram-van-heuveln",
@@ -212,7 +269,9 @@
     "links": {
       "website": "https://homepages.hass.rpi.edu/heuveb/"
     },
-    "photo": "/assets/portraits/bram-van-heuveln.webp"
+    "photo": "/assets/portraits/bram-van-heuveln.webp",
+    "role": "Senior Lecturer in Cognitive Science",
+    "affiliation": "Rensselaer Polytechnic Institute"
   },
   {
     "id": "pietro-vigiani",
@@ -221,6 +280,8 @@
       "website": "https://sites.google.com/sns.it/pietrovigiani",
       "institute": "https://cs.cas.cz/staff/vigiani/en"
     },
-    "photo": "/assets/portraits/pietro-vigiani.webp"
+    "photo": "/assets/portraits/pietro-vigiani.webp",
+    "role": "FWO Junior Postdoctoral Fellow",
+    "affiliation": "Ghent University"
   }
 ]

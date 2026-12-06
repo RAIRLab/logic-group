@@ -20,8 +20,8 @@ permalink: /
     </section>
   </div>
   <aside class="meeting" aria-labelledby="meeting-title">
-    <h2 id="meeting-title">Weekly seminar</h2>
-    <p class="meeting-time">Wednesdays at 2 p.m.</p>
+    <h2 id="meeting-title">Fall 2026 seminar</h2>
+    <p class="meeting-time">Wednesdays at 2:30 p.m.</p>
     <p>Troy, New York · Eastern time</p>
     <p>To attend or listen in, contact James Oswald at <a href="mailto:oswalj@rpi.edu">oswalj@rpi.edu</a> to confirm the next meeting.</p>
   </aside>

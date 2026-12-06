@@ -1,0 +1,54 @@
+[
+  {
+    "heading": "Workshops and reading sessions",
+    "events": [
+      {
+        "date": "2026-10-07",
+        "title": "Work-in-progress workshop",
+        "detail": "Participants brought research ideas and open questions for group discussion."
+      },
+      {
+        "date": "2026-10-28",
+        "title": "Font reading group",
+        "detail": "Jitka Kadlečíková and Yingrui Yang led the discussion of Josep Maria Font’s Abstract Algebraic Logic."
+      },
+      {
+        "date": "2026-11-04",
+        "title": "Font reading group",
+        "detail": "Scheduled reading on sequents, starting on page 17 and aiming for page 26."
+      },
+      {
+        "date": "2026-11-11",
+        "title": "Font reading group"
+      },
+      {
+        "date": "2026-11-18",
+        "title": "Font reading group"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Font reading group"
+      }
+    ]
+  },
+  {
+    "heading": "Related Cognitive Science colloquia",
+    "events": [
+      {
+        "date": "2026-10-14",
+        "title": "Rohan French · Underdetermination and Undefinability in Substructural Modal Logics",
+        "detail": "University of California, Davis. Noon colloquium."
+      },
+      {
+        "date": "2026-10-28",
+        "title": "Jitka Kadlečíková · Logic colloquium",
+        "detail": "Noon in Carnegie."
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Paul Bello · Remote colloquium",
+        "detail": "Announced remote presentation by Paul Bello of the U.S. Naval Research Laboratory."
+      }
+    ]
+  }
+]

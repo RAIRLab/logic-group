@@ -105,6 +105,14 @@ h3 { font-size: 1.1rem; letter-spacing: -.025em; }
 .lab-grid h2 { font-size: 1.35rem; margin-bottom: .55rem; }
 .lab-grid p { line-height: 1.65; }
 .visit { display: inline-block; margin-top: .5rem; }
+.speaker-position { margin: .35rem 0 .6rem; line-height: 1.4; }
+.speaker-position span { display: block; }
+.speaker-position span + span { color: var(--muted); }
+.fall-program { margin: 1.25rem 0; }
+.fall-program summary { font-weight: 600; cursor: pointer; }
+.program-list { padding: 0; list-style: none; }
+.program-list li { display: grid; grid-template-columns: 4.7rem 1fr; gap: .65rem; padding: .5rem 0; }
+.program-list small { display: block; color: var(--muted); }
 .filters { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 1rem; margin-bottom: 1.25rem; }
 .filters label { display: grid; gap: .35rem; font-size: .9rem; font-weight: 600; }
 .filters input, .filters select, .filters button { border: 1px solid var(--rule); border-radius: .2rem; color: var(--ink); background: var(--paper); min-height: 2.65rem; padding: .45rem .65rem; font-size: 1rem; font-weight: 400; }
