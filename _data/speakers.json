@@ -7,7 +7,8 @@
       "scholar": "https://scholar.google.com/citations?user=cdQ_HrAAAAAJ",
       "orcid": "https://orcid.org/0000-0003-0216-3930",
       "github": "https://github.com/bradleypallen/",
-      "linkedin": "https://www.linkedin.com/in/bpallen"
+      "linkedin": "https://www.linkedin.com/in/bpallen",
+      "wikidata": "https://www.wikidata.org/wiki/Q125730737"
     },
     "photo": "/assets/portraits/bradley-allen.jpg",
     "role": "Researcher, Intelligent Data Engineering Lab",
@@ -17,7 +18,9 @@
     "id": "konstantine-arkoudas",
     "name": "Konstantine Arkoudas",
     "links": {
-      "website": "https://people.csail.mit.edu/kostas/"
+      "website": "https://people.csail.mit.edu/kostas/",
+      "dblp": "https://dblp.org/pid/05/6172.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q102402813"
     },
     "photo": "https://kinit.sk/wp-content/uploads/2026/10/arkoudas-konstantine.png",
     "role": "Research Consultant",
@@ -29,7 +32,8 @@
     "links": {
       "university": "https://www.lsuneworleans.edu/faculty/shreya-banerjee",
       "dblp": "https://dblp.org/pid/169/2074-1.html",
-      "linkedin": "https://www.linkedin.com/in/shreyabbanerjee/"
+      "linkedin": "https://www.linkedin.com/in/shreyabbanerjee/",
+      "orcid": "https://orcid.org/0000-0003-3983-2579"
     },
     "photo": "https://cdn.prod.website-files.com/6a05cd47ac20481315e10a39/6a0610d25d476a9add9765f1_Banerjee.jpeg",
     "role": "Assistant Professor of Computer Science",
@@ -40,7 +44,10 @@
     "name": "Marta Bílková",
     "links": {
       "website": "https://sites.google.com/view/martabilkova/home",
-      "scholar": "https://scholar.google.com/citations?user=RLYD5ewAAAAJ"
+      "scholar": "https://scholar.google.com/citations?user=RLYD5ewAAAAJ",
+      "orcid": "https://orcid.org/0000-0002-3490-2083",
+      "dblp": "https://dblp.org/pid/89/6395.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q131290261"
     },
     "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=RLYD5ewAAAAJ&citpid=2",
     "role": "Senior Researcher",
@@ -52,7 +59,9 @@
     "links": {
       "website": "https://kryten.mm.rpi.edu/selmerbringsjord.html",
       "university": "https://faculty.rpi.edu/selmer-bringsjord",
-      "orcid": "https://orcid.org/0000-0002-5700-1990"
+      "orcid": "https://orcid.org/0000-0002-5700-1990",
+      "dblp": "https://dblp.org/pid/99/3934.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q16192619"
     },
     "photo": "/assets/portraits/selmer-bringsjord.webp",
     "role": "Professor of Cognitive Science and Director of the RAIR Lab",
@@ -105,7 +114,11 @@
     "name": "Thomas Macaulay Ferguson",
     "links": {
       "university": "https://faculty.rpi.edu/thomas-ferguson",
-      "orcid": "https://orcid.org/0000-0002-6494-1833"
+      "orcid": "https://orcid.org/0000-0002-6494-1833",
+      "scholar": "https://scholar.google.com/citations?user=_WUL6TUAAAAJ",
+      "dblp": "https://dblp.org/pid/115/6767.html",
+      "github": "https://github.com/thomasferguson",
+      "wikidata": "https://www.wikidata.org/wiki/Q102750320"
     },
     "photo": "/assets/portraits/thomas-ferguson.webp",
     "role": "Associate Professor of Cognitive Science",
@@ -115,7 +128,10 @@
     "id": "melvin-fitting",
     "name": "Melvin Fitting",
     "links": {
-      "university": "https://www.gc.cuny.edu/people/melvin-fitting"
+      "university": "https://www.gc.cuny.edu/people/melvin-fitting",
+      "scholar": "https://scholar.google.com/citations?user=SbWLbuwAAAAJ",
+      "dblp": "https://dblp.org/pid/f/MelvinFitting.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q16105913"
     },
     "photo": "https://sartemov.ws.gc.cuny.edu/files/2023/01/Fitting-1200x1372.jpg",
     "role": "Professor Emeritus of Computer Science, Mathematics, and Philosophy",
@@ -139,7 +155,9 @@
       "github": "https://github.com/mjgiancola",
       "orcid": "https://orcid.org/0000-0002-7194-5082",
       "scholar": "https://scholar.google.com/citations?user=jLS7LmUAAAAJ",
-      "linkedin": "https://linkedin.com/in/mjgiancola"
+      "linkedin": "https://linkedin.com/in/mjgiancola",
+      "dblp": "https://dblp.org/pid/221/6105.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q126719208"
     },
     "photo": "/assets/portraits/michael-giancola.png",
     "role": "Lead Generative AI Engineer",
@@ -150,7 +168,12 @@
     "name": "Naveen Sundar Govindarajulu",
     "links": {
       "github": "https://github.com/naveensundarg",
-      "publications": "https://ijcai.org/authors/naveen-sundar-govindarajulu/"
+      "publications": "https://ijcai.org/authors/naveen-sundar-govindarajulu/",
+      "orcid": "https://orcid.org/0000-0003-4772-6960",
+      "scholar": "https://scholar.google.com/citations?user=LeBFHekAAAAJ",
+      "dblp": "https://dblp.org/pid/09/3402.html",
+      "website": "https://www.naveensundarg.com/",
+      "wikidata": "https://www.wikidata.org/wiki/Q126934786"
     },
     "photo": "/assets/portraits/naveen-sundar-govindarajulu.webp",
     "role": "Machine Learning Engineer",
@@ -181,7 +204,9 @@
     "name": "Shay Logan",
     "links": {
       "university": "https://www.k-state.edu/philos/about/people/faculty/Logan.html",
-      "philpeople": "https://philpeople.org/profiles/shay-logan"
+      "philpeople": "https://philpeople.org/profiles/shay-logan",
+      "scholar": "https://scholar.google.com/citations?user=9zZ8RXQAAAAJ",
+      "wikidata": "https://www.wikidata.org/wiki/Q136664243"
     },
     "photo": "https://www.k-state.edu/philos/images/shay%20logan.jpg",
     "role": "Professor of Philosophy",
@@ -192,7 +217,11 @@
     "name": "Ana Milanova",
     "links": {
       "website": "https://milana2.github.io/cs-webpage/",
-      "university": "https://faculty.rpi.edu/ana-milanova"
+      "university": "https://faculty.rpi.edu/ana-milanova",
+      "orcid": "https://orcid.org/0009-0005-9667-5276",
+      "scholar": "https://scholar.google.com/citations?user=PsGxHG0AAAAJ",
+      "dblp": "https://dblp.org/pid/252/3794.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q102315699"
     },
     "photo": "https://faculty.rpi.edu/sites/default/files/2021-12/Milanova_crop.jpg",
     "role": "Professor of Computer Science",
@@ -206,7 +235,10 @@
       "github": "https://github.com/James-Oswald",
       "orcid": "https://orcid.org/0000-0003-1195-4793",
       "scholar": "https://scholar.google.com/citations?user=2AOWZDUAAAAJ",
-      "linkedin": "https://www.linkedin.com/in/james-t-oswald"
+      "linkedin": "https://www.linkedin.com/in/james-t-oswald",
+      "dblp": "https://dblp.org/pid/337/9226.html",
+      "openalex": "https://openalex.org/A5020024318",
+      "wikidata": "https://www.wikidata.org/wiki/Q126162861"
     },
     "photo": "/assets/portraits/james-oswald.webp",
     "role": "Ph.D. Candidate in Computer Science",
@@ -216,7 +248,9 @@
     "id": "elisangela-ramirez-camara",
     "name": "Elisángela Ramírez Cámara",
     "links": {
-      "university": "https://filosoficas.unam.mx/sitio/aso-elisaangelaramairezcaamara110"
+      "university": "https://filosoficas.unam.mx/sitio/aso-elisaangelaramairezcaamara110",
+      "orcid": "https://orcid.org/0000-0002-1684-4473",
+      "philpeople": "https://philpeople.org/profiles/elisangela-ramirez-camara-1/publications"
     },
     "photo": "/assets/portraits/elisangela-ramirez-camara.webp",
     "role": "Philosophy Researcher",
@@ -228,7 +262,10 @@
     "links": {
       "website": "https://brandonrozek.com/",
       "github": "https://github.com/Brandon-Rozek",
-      "orcid": "https://orcid.org/0000-0002-4537-559X"
+      "orcid": "https://orcid.org/0000-0002-4537-559X",
+      "scholar": "https://scholar.google.com/citations?user=JrgtnwgAAAAJ",
+      "dblp": "https://dblp.org/pid/300/9484.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q126398488"
     },
     "photo": "/assets/portraits/brandon-rozek.webp",
     "role": "Applied Scientist",
@@ -238,17 +275,24 @@
     "id": "john-slowik",
     "name": "John Slowik",
     "links": {
-      "linkedin": "https://www.linkedin.com/in/john-slowik-7a01552b5"
+      "linkedin": "https://www.linkedin.com/in/john-slowik-7a01552b5",
+      "dblp": "https://dblp.org/pid/337/9016.html",
+      "lab": "https://rairlab.org/members/#john-slowik",
+      "wikidata": "https://www.wikidata.org/wiki/Q126707611"
     },
     "role": "Ph.D. Student",
-    "affiliation": "Rensselaer Polytechnic Institute"
+    "affiliation": "Rensselaer Polytechnic Institute",
+    "photo": "/assets/portraits/john-slowik.jpg"
   },
   {
     "id": "andrew-tedder",
     "name": "Andrew Tedder",
     "links": {
       "website": "https://sites.google.com/view/andrewjtedder/home",
-      "scholar": "https://scholar.google.com/citations?user=m4qjYJ8AAAAJ"
+      "scholar": "https://scholar.google.com/citations?user=m4qjYJ8AAAAJ",
+      "orcid": "https://orcid.org/0000-0002-2303-003X",
+      "dblp": "https://dblp.org/pid/187/4564.html",
+      "wikidata": "https://www.wikidata.org/wiki/Q130479960"
     },
     "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=m4qjYJ8AAAAJ&citpid=2",
     "role": "Research Fellow in Philosophy",
@@ -258,7 +302,8 @@
     "id": "timofey-tylik",
     "name": "Timofey Tylik",
     "links": {
-      "orcid": "https://orcid.org/0009-0002-9180-7194"
+      "orcid": "https://orcid.org/0009-0002-9180-7194",
+      "linkedin": "https://www.linkedin.com/in/tylikt"
     },
     "photo": "/assets/portraits/timofey-tylik.webp",
     "role": "M.S. Student in Mathematics",
@@ -268,7 +313,9 @@
     "id": "bram-van-heuveln",
     "name": "Bram van Heuveln",
     "links": {
-      "website": "https://homepages.hass.rpi.edu/heuveb/"
+      "website": "https://homepages.hass.rpi.edu/heuveb/",
+      "orcid": "https://orcid.org/0000-0002-4478-2812",
+      "wikidata": "https://www.wikidata.org/wiki/Q139844886"
     },
     "photo": "/assets/portraits/bram-van-heuveln.webp",
     "role": "Senior Lecturer in Cognitive Science",
@@ -279,7 +326,9 @@
     "name": "Pietro Vigiani",
     "links": {
       "website": "https://sites.google.com/sns.it/pietrovigiani",
-      "institute": "https://cs.cas.cz/staff/vigiani/en"
+      "institute": "https://cs.cas.cz/staff/vigiani/en",
+      "orcid": "https://orcid.org/0000-0003-3385-0805",
+      "university": "https://research.flw.ugent.be/en/pietro.vigiani"
     },
     "photo": "/assets/portraits/pietro-vigiani.webp",
     "role": "FWO Junior Postdoctoral Fellow",

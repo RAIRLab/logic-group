@@ -71,14 +71,15 @@ h3 { font-size: 1.1rem; letter-spacing: -.025em; }
 .talk-table thead th { font-size: .9rem; color: var(--muted); font-weight: 500; padding-block: .4rem; }
 .talk-table tbody tr { border-top: 1px solid var(--rule); }
 
-.speaker-grid { list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 3rem 1.5rem; padding: 0; margin: 0; }
+.speakers-directory { max-width: none; }
+.speaker-grid { list-style: none; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 2.5rem 1rem; padding: 0; margin: 0; }
 .speaker-grid li { min-width: 0; text-align: center; scroll-margin-top: 1rem; }
 .speaker-grid li:target { outline: 2px solid var(--teal); outline-offset: .4rem; }
-.speaker-photo { display: block; width: min(100%,250px); height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 35%; border-radius: 50%; margin: 0 auto 1rem; }
-.speaker-grid h2 { font-size: 1.24rem; line-height: 1.3; }
+.speaker-photo { display: block; width: min(100%,160px); height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 35%; border-radius: 50%; margin: 0 auto 1rem; }
+.speaker-grid h2 { font-size: 1.08rem; line-height: 1.3; }
 .speaker-talks { display: inline-block; margin: .3rem 0; color: var(--muted); font-size: .94rem; }
 .profiles { display: flex; justify-content: center; flex-wrap: wrap; align-items: center; gap: .2rem 1rem; }
-.profiles a { display: inline-flex; align-items: center; gap: .32rem; min-height: 28px; font-size: .93rem; }
+.profiles a { overflow-wrap: anywhere; display: inline-flex; align-items: center; gap: .32rem; min-height: 28px; font-size: .93rem; }
 .platform-icon { width: 1rem; height: 1rem; flex: none; }
 .home-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(14rem,1fr); align-items: start; gap: clamp(2rem,7vw,8rem); max-width: 74rem; padding-block: clamp(2rem,5vw,4.6rem) 2.3rem; }
 .home-grid .intro { max-width: 43rem; }
@@ -136,6 +137,9 @@ tr:target { background: var(--surface); outline: 2px solid var(--teal); outline-
   .nav { grid-column: 1/-1; justify-content: space-between; gap: .35rem; }
   .nav a { min-height: 44px; }
 }
+@media (max-width: 1000px) {
+  .speaker-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
 @media (max-width: 700px) {
   .speaker-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .home-grid { grid-template-columns: 1fr; gap: 1.4rem; }
@@ -147,8 +151,9 @@ tr:target { background: var(--surface); outline: 2px solid var(--teal); outline-
   .talk-table th, .talk-table td { padding-right: .55rem; }
 }
 @media (max-width: 520px) {
-  .speaker-grid, .lab-grid { grid-template-columns: minmax(0,1fr); }
-  .speaker-photo { width: min(100%,210px); }
+  .lab-grid { grid-template-columns: minmax(0,1fr); }
+  .speaker-grid { gap: 2rem .8rem; }
+  .speaker-photo { width: min(100%,128px); }
   .bar { column-gap: .7rem; }
   .institutional-marks { gap: .55rem; }
   .institute img { width: 37px; }

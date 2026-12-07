@@ -50,5 +50,13 @@
   "publications": {
     "label": "Publications",
     "icon": "book"
+  },
+  "wikidata": {
+    "label": "Wikidata",
+    "icon": "book"
+  },
+  "openalex": {
+    "label": "OpenAlex",
+    "icon": "book"
   }
 }
