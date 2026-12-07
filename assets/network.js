@@ -281,14 +281,15 @@
     redrawGeometry();
     function mode(view) {
       const graph=view==='graph';
-      grid.hidden=graph;network.hidden=!graph;
+      grid.hidden=view!=='grid';network.hidden=!graph;
+      const timeline=document.getElementById('speaker-timeline');if(timeline)timeline.hidden=view!=='timeline';
       for(const button of switcher.querySelectorAll('button')) button.setAttribute('aria-pressed',String(button.dataset.view===view));
       if(graph&&selected)select(selected);
     }
     switcher.hidden=false;
     for(const button of switcher.querySelectorAll('button'))button.addEventListener('click',()=>mode(button.dataset.view));
-    mode('graph');
-    if(location.hash && layout.nodes.has(location.hash.slice(1)))select(location.hash.slice(1));
+    mode(document.getElementById('speaker-timeline')?'timeline':'graph');
+    if(location.hash && layout.nodes.has(location.hash.slice(1))&&!document.getElementById('speaker-timeline'))select(location.hash.slice(1));
     window.addEventListener('hashchange',()=>{if(layout.nodes.has(location.hash.slice(1)))select(location.hash.slice(1));});
   }
   if(typeof module!=='undefined') module.exports={sizeFor,clusterLayout,coauthorEdges,affiliationEdges,combinedEdges,hullFor,canonicalInstitution,lines};

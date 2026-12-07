@@ -4,13 +4,31 @@ description: Speakers at the New York Capital Region Logic Group, with academic 
 permalink: /speakers/
 script: /assets/portraits.js
 network: true
+timeline: true
 ---
 <div class="inside speakers-directory">
   <div class="intro"><h1>Speakers</h1></div>
   <div class="speaker-view-switch" hidden aria-label="Speaker display mode">
-    <button type="button" data-view="graph" aria-pressed="true">Network</button>
+    <button type="button" data-view="timeline" aria-pressed="true">Timeline</button>
+    <button type="button" data-view="graph" aria-pressed="false">Network</button>
     <button type="button" data-view="grid" aria-pressed="false">Grid</button>
   </div>
+  <section class="speaker-timeline" id="speaker-timeline" hidden aria-label="Speaker timeline">
+    <div class="timeline-header">
+      <div><h2>Five years of Logic Group</h2><p>Everyone enters at their first recorded seminar talk. Each dot is a subsequent talk, not a research affiliation.</p></div>
+      <div class="timeline-stats" id="timeline-stats" aria-label="Archive statistics"></div>
+    </div>
+    <div class="timeline-toolbar">
+      <span><i class="timeline-legend-portrait"></i> First recorded talk <i class="timeline-legend-dot"></i> Later talk</span>
+      <label><input type="checkbox" id="timeline-show-talks" checked> Show subsequent talks</label>
+    </div>
+    <nav class="timeline-cohorts" id="timeline-cohorts" aria-label="First-talk cohorts"></nav>
+    <div class="timeline-scroll" tabindex="0" aria-label="Scrollable chronological chart">
+      <div id="timeline-chart" class="timeline-chart"></div>
+    </div>
+    <p class="timeline-note">Dates are drawn from the seminar archive, not from a person's actual date of joining the group. Portrait diameter reflects total recorded talks.</p>
+  </section>
+  <script type="application/json" id="timeline-talks">{{ site.data.talks | jsonify }}</script>
   <section class="speaker-network" id="speaker-network" hidden aria-label="Speaker coauthorship network">
     <div class="network-legend">
       <span><i class="network-legend-dot"></i> Portrait size: number of talks</span>
