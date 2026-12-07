@@ -1,0 +1,20 @@
+[
+  {"doi":"10.1007/978-3-031-19907-3_17","title":"PERI.2 Goes to PreSchool and Beyond, in Search of AGI","speakers":["selmer-bringsjord","naveen-sundar-govindarajulu","john-slowik","james-oswald","michael-giancola","shreya-banerjee"]},
+  {"doi":"10.1007/978-3-031-19907-3_21","title":"Toward Generating Natural-Language Explanations of Modal-Logic Proofs","speakers":["michael-giancola","selmer-bringsjord","naveen-sundar-govindarajulu"]},
+  {"doi":"10.1109/ISMVL60454.2024.00025","title":"Counterexample Sufficiency in Modifications to Strict-Tolerant Logics","speakers":["jitka-kadlecikova","thomas-ferguson"]},
+  {"doi":"10.1007/s10670-025-00978-w","title":"Contextual Entailment and Containment: A Ternary Approach to Information and Topic Inclusion","speakers":["pietro-vigiani","thomas-ferguson"]},
+  {"doi":"10.1007/978-3-031-33469-6_7","title":"The M Cognitive Meta-architecture as Touchstone for Standard Modeling of AGI-Level Minds","speakers":["selmer-bringsjord","james-oswald","michael-giancola","brandon-rozek","naveen-sundar-govindarajulu"]},
+  {"doi":"10.1007/978-3-032-33195-3_26","title":"A Legg-Hutter Intelligence Measure for Continuous-Time Analog Agents and Environments","speakers":["timofey-tylik","james-oswald","thomas-ferguson","selmer-bringsjord"]},
+  {"doi":"10.1007/978-3-032-13562-9_17","title":"Tableaux for Epistemic Gödel Logic","speakers":["marta-bilkova","thomas-ferguson"]},
+  {"doi":"10.1007/s10670-023-00748-6","title":"Topic Transparency and Variable Sharing in Weak Relevant Logics","speakers":["thomas-ferguson","shay-logan"]},
+  {"doi":"10.1177/29498732261479053","title":"Sound and Complete Neurosymbolic Reasoning With LLM-Grounded Interpretations","speakers":["bradley-allen","thomas-ferguson"]},
+  {"doi":"10.1016/j.tcs.2003.12.010","title":"The modal argument for hypercomputing minds","speakers":["selmer-bringsjord","konstantine-arkoudas"]},
+  {"doi":"10.1017/S1755020324000261","title":"γ-Admissibility in First-Order Relevant Logics: Proof Using Normal Models in the Mares–Goldblatt Setting","speakers":["nick-ferenz","thomas-ferguson"]},
+  {"doi":"10.1007/s10670-025-01012-9","title":"Relevance via Topicality in First Order Logics","speakers":["nick-ferenz","andrew-tedder"]},
+  {"doi":"10.3390/philosophies11060220","title":"Formal Assessment of Brachman–Levesque Common Human Intelligence","speakers":["selmer-bringsjord","xiye-fan","naveen-sundar-govindarajulu"]},
+  {"doi":"10.1017/CBO9780511978036.025","title":"Piagetian Roboethics via Category Theory","speakers":["selmer-bringsjord","bram-van-heuveln","konstantine-arkoudas"]},
+  {"doi":"10.26686/ajl.v18i5.6919","title":"Episodes in Model-Theoretic Xenology: Rationals as Positive Integers in R#","speakers":["thomas-ferguson","elisangela-ramirez-camara"]},
+  {"doi":"10.1007/s11229-022-03732-9","title":"Relevant Propositional Dynamic Logic","speakers":["andrew-tedder","marta-bilkova"]},
+  {"doi":"10.1007/s10849-026-09454-2","title":"VSPursuer: A Tool for Finding Matrices Witnessing the Variable Sharing Property","speakers":["brandon-rozek","andrew-tedder"]},
+  {"doi":"10.1007/s13218-024-00848-7","title":"Modeling C0 Family Logics for Artificial Intelligence: Doxastic-Temporal Logics for Reasoning About Goals","speakers":["james-oswald","brandon-rozek","thomas-ferguson"]}
+]

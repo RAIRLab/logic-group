@@ -14,4 +14,4 @@ navigation:
   - { label: Labs, url: /labs/ }
 rair_url: https://rairlab.github.io/RAIR-Website/
 cats_url: https://cats-laboratory.github.io/catslab/
-exclude: [README.md]
+exclude: [README.md, tests]
