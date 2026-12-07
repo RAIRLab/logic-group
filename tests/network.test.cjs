@@ -55,12 +55,12 @@ test('secondary grid weighting remains intact',()=>{
   assert.deepEqual(weightedSpeakerOrder(cards,()=>.5).map(x=>x.id),['frequent','prof','regular','ms']);
 });
 
-test('all six requested connections are present by default and do not invent coauthorship',()=>{
-  assert.equal(connections.length,6);
-  assert.equal(edges.filter(e=>e.curated).length,6);
+test('all seven requested connections are present by default and do not invent coauthorship',()=>{
+  assert.equal(connections.length,7);
+  assert.equal(edges.filter(e=>e.curated).length,7);
   for(const c of connections){const e=edges.find(e=>[e.a,e.b].includes(c.a)&&[e.a,e.b].includes(c.b));assert(e.curated);assert.equal(e.papers.length,0);}
   const visible=edges.filter(e=>e.papers.length||e.curated);
-  assert.equal(visible.length,46);
+  assert.equal(visible.length,47);
   assert.equal(new Set(visible.flatMap(e=>[e.a,e.b])).size,26);
 });
 
