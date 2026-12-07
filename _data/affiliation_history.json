@@ -1,0 +1,186 @@
+{
+  "bradley-allen": [
+    {
+      "institution": "Carnegie Mellon University",
+      "kind": "Education and research employment",
+      "source": "https://bradleypallen.org/"
+    }
+  ],
+  "konstantine-arkoudas": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "kind": "Education and former research faculty",
+      "source": "https://news.rpi.edu/luwakkey/598"
+    },
+    {
+      "institution": "Massachusetts Institute of Technology",
+      "kind": "Graduate education",
+      "source": "https://www.endeavor.org.gr/mentors/konstantine-arkoudas"
+    }
+  ],
+  "shreya-banerjee": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "kind": "Doctoral education and former RAIR research",
+      "source": "https://cs.uno.edu/~shreya/"
+    }
+  ],
+  "selmer-bringsjord": [
+    {
+      "institution": "University of Pennsylvania",
+      "kind": "Undergraduate education",
+      "source": "https://news.rpi.edu/luwakkey/360"
+    },
+    {
+      "institution": "Brown University",
+      "kind": "Doctoral education",
+      "source": "https://news.rpi.edu/luwakkey/360"
+    }
+  ],
+  "kimberly-cornell": [
+    {
+      "institution": "College of Saint Rose",
+      "kind": "Former faculty",
+      "source": "https://www.albany.edu/cehc/news/2022-cehc-adds-three-new-professors-its-faculty-ranks"
+    },
+    {
+      "institution": "SUNY Plattsburgh",
+      "kind": "Undergraduate education",
+      "source": "https://www.albany.edu/cehc/faculty/kimberly-cornell"
+    }
+  ],
+  "nick-ferenz": [
+    {
+      "institution": "Czech Academy of Sciences",
+      "kind": "Earlier publication affiliation",
+      "source": "https://link.springer.com/article/10.1007/s10992-024-09753-8"
+    }
+  ],
+  "thomas-ferguson": [
+    {
+      "institution": "Czech Academy of Sciences",
+      "kind": "Former research employment",
+      "source": "https://faculty.rpi.edu/thomas-ferguson"
+    },
+    {
+      "institution": "University of Amsterdam",
+      "kind": "Former research employment",
+      "source": "https://faculty.rpi.edu/thomas-ferguson"
+    },
+    {
+      "institution": "University of St Andrews",
+      "kind": "Former research employment",
+      "source": "https://faculty.rpi.edu/thomas-ferguson"
+    },
+    {
+      "institution": "City University of New York",
+      "kind": "Doctoral education",
+      "source": "https://faculty.rpi.edu/thomas-ferguson"
+    },
+    {
+      "institution": "Ruhr University Bochum",
+      "kind": "Habilitation",
+      "source": "https://faculty.rpi.edu/thomas-ferguson"
+    }
+  ],
+  "melvin-fitting": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "kind": "Undergraduate education",
+      "source": "https://unibuc.ro/wp-content/uploads/2020/07/INTERIOR-BROSURA-DHC-31.10-WEB.pdf#page=12"
+    },
+    {
+      "institution": "Yeshiva University",
+      "kind": "Graduate education",
+      "source": "https://unibuc.ro/wp-content/uploads/2020/07/INTERIOR-BROSURA-DHC-31.10-WEB.pdf#page=12"
+    }
+  ],
+  "michael-giancola": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "kind": "Graduate education",
+      "source": "https://mjgiancola.github.io/"
+    },
+    {
+      "institution": "Worcester Polytechnic Institute",
+      "kind": "Undergraduate education",
+      "source": "https://mjgiancola.github.io/"
+    },
+    {
+      "institution": "Amazon Web Services",
+      "kind": "Former internships",
+      "source": "https://orcid.org/0000-0002-7194-5082"
+    }
+  ],
+  "naveen-sundar-govindarajulu": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "kind": "Doctoral education and former RAIR research",
+      "source": "https://conferences.au.dk/robo-philosophy/workshops/workshop-4-speakers-phronesis-and-computation-current-perspectives"
+    }
+  ],
+  "jitka-kadlecikova": [
+    {
+      "institution": "Palacký University Olomouc",
+      "kind": "Publication affiliation",
+      "source": "https://philarchive.org/archive/FERTAF-5#page=1"
+    }
+  ],
+  "shay-logan": [
+    {
+      "institution": "University of Minnesota",
+      "kind": "Doctoral education",
+      "source": "https://philpeople.org/public_cache/file?content_type=application%2Fpdf&key=wk79vteaj9bnvfengzvixb6wpqac#page=1"
+    }
+  ],
+  "ana-milanova": [
+    {
+      "institution": "Rutgers University",
+      "kind": "Doctoral education",
+      "source": "https://cs.rpi.edu/~milanova/Milanova_Ana_CV_Oct23_External.pdf#page=1"
+    }
+  ],
+  "brandon-rozek": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "kind": "Doctoral education and former RAIR research",
+      "source": "https://brandonrozek.com/research/"
+    }
+  ],
+  "andrew-tedder": [
+    {
+      "institution": "Czech Academy of Sciences",
+      "kind": "Former research employment",
+      "source": "https://sites.google.com/view/andrewjtedder/home"
+    },
+    {
+      "institution": "University of Vienna",
+      "kind": "Former research employment",
+      "source": "https://sites.google.com/view/andrewjtedder/home"
+    },
+    {
+      "institution": "University of Connecticut",
+      "kind": "Doctoral education",
+      "source": "https://sites.google.com/view/andrewjtedder/home"
+    }
+  ],
+  "pietro-vigiani": [
+    {
+      "institution": "Czech Academy of Sciences",
+      "kind": "Former postdoctoral research",
+      "source": "https://www.ustavinformatiky.cz/logics/index.html"
+    },
+    {
+      "institution": "Scuola Normale Superiore",
+      "kind": "Doctoral education",
+      "source": "https://sites.google.com/sns.it/pietrovigiani/home-page"
+    }
+  ],
+  "james-oswald": [
+    {
+      "institution": "University at Albany, SUNY",
+      "kind": "Undergraduate education and research",
+      "source": "https://jamesoswald.dev/about/"
+    }
+  ]
+}
