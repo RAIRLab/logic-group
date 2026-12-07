@@ -11,6 +11,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/brand/rair-avatar.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if page.timeline %}<script defer src="{{ '/assets/timeline.js' | relative_url }}"></script>{% endif %}
   {% if page.network %}<script defer src="{{ '/assets/network.js' | relative_url }}"></script>{% endif %}
   {% if page.script %}<script defer src="{{ page.script | relative_url }}"></script>{% endif %}
 </head>
