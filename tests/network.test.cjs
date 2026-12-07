@@ -63,3 +63,20 @@ test('all six requested connections are present by default and do not invent coa
   assert.equal(visible.length,46);
   assert.equal(new Set(visible.flatMap(e=>[e.a,e.b])).size,26);
 });
+
+test('idle motion stays within a gentle two-unit drift without altering physics positions',()=>{
+  const {ambientPosition}=require('../assets/network.js');
+  const sim=createSimulation(speakers,edges,1.5);
+  for(let i=0;i<500;i++)stepSimulation(sim,{ambient:false});
+  const node=sim.points[0],original=[node.x,node.y],first=ambientPosition(node,0);
+  for(let t=0;t<1200;t++){
+    const p=ambientPosition(node,t);
+    assert(Math.abs(p.x-node.x)<=2.000001);
+    assert(Math.abs(p.y-node.y)<=2.000001);
+    assert.deepEqual([node.x,node.y],original);
+  }
+  assert.notDeepEqual(ambientPosition(node,120),first);
+  assert.deepEqual(ambientPosition(node,120,false),{x:node.x,y:node.y});
+  node.pinned=true;
+  assert.deepEqual(ambientPosition(node,120),{x:node.x,y:node.y});
+});
