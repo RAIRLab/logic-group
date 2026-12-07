@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   const NS='http://www.w3.org/2000/svg',GOLDEN=Math.PI*(3-Math.sqrt(5));
-  function sizeFor(count,min,max){return max===min?37:25+25*(count-min)/(max-min);}
+  function sizeFor(count,min,max){return max===min?36:29+14.5*(count-min)/(max-min);}
   function canonicalInstitution(name){return ({'Institute of Computer Science, Czech Academy of Sciences':'Czech Academy of Sciences','CUNY Graduate Center':'City University of New York'})[name]||name;}
   function institutions(speaker,history={}){return new Set([speaker.affiliation,...(history[speaker.id]||[]).map(h=>h.institution)].filter(Boolean).map(canonicalInstitution));}
   function affiliationEdges(speakers,history={}){
@@ -26,11 +26,12 @@
     }
     return [...edges.values()];
   }
-  function combinedEdges(papers,speakers,history={}){
+  function combinedEdges(papers,speakers,history={},connections=[]){
     const ids=new Set(speakers.map(s=>s.id)),map=new Map();
-    function add(e){const [a,b]=[e.a,e.b].sort(),key=a+'|'+b,prev=map.get(key)||{a,b,papers:[],institutions:[],affiliationWeight:0};map.set(key,{...prev,...e,a,b});}
+    function add(e){const [a,b]=[e.a,e.b].sort(),key=a+'|'+b,prev=map.get(key)||{a,b,papers:[],institutions:[],affiliationWeight:0,curated:false};map.set(key,{...prev,...e,a,b});}
     for(const e of coauthorEdges(papers,ids))add(e);
     for(const e of affiliationEdges(speakers,history))add(e);
+    for(const e of connections)if(e.a!==e.b&&ids.has(e.a)&&ids.has(e.b))add({a:e.a,b:e.b,curated:true});
     return [...map.values()];
   }
   function paperWeight(e){return Math.log2(1+e.papers.length);}
@@ -47,7 +48,7 @@
       nodes.set(s.id,{...s,r:sizeFor(s.count,min,max),x:width/2+Math.cos(theta)*rad*width*.43,y:height/2+Math.sin(theta)*rad*height*.43,vx:0,vy:0,phase:i*GOLDEN,pinned:false});
     }
     const points=[...nodes.values()],degree=new Map(points.map(n=>[n.id,0]));
-    for(const e of edges){const w=paperWeight(e);if(w){degree.set(e.a,(degree.get(e.a)||0)+w);degree.set(e.b,(degree.get(e.b)||0)+w);}}
+    for(const e of edges){const w=paperWeight(e)+(e.curated?.82:0);if(w){degree.set(e.a,(degree.get(e.a)||0)+w);degree.set(e.b,(degree.get(e.b)||0)+w);}}
     return {width,height,nodes,points,edges,degree,tick:0};
   }
   function clamp(n,sim,bounce=true){
@@ -62,23 +63,27 @@
     for(const n of points){
       if(n.pinned){n.vx=n.vy=0;continue;}
       // Only global centering; no institutional anchors or clustering.
-      n.vx+=(width/2-n.x)*.0022*dt;n.vy+=(height/2-n.y)*.0022*dt;
+      n.vx+=(width/2-n.x)*.0046*dt;n.vy+=(height/2-n.y)*.0046*dt;
+      // A soft inset wall prevents repulsion from lining nodes up along the frame.
+      const padding=n.r+42,wall=.055;
+      n.vx+=wall*(Math.max(0,padding-n.x)-Math.max(0,n.x-(width-padding)))*dt;
+      n.vy+=wall*(Math.max(0,padding-n.y)-Math.max(0,n.y-(height-padding-12)))*dt;
       if(ambient){n.vx+=Math.sin(sim.tick*.023+n.phase)*.085*dt;n.vy+=Math.cos(sim.tick*.019+n.phase)*.085*dt;}
     }
     for(let i=0;i<points.length;i++)for(let j=i+1;j<points.length;j++){
       const a=points[i],b=points[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.max(.01,Math.hypot(dx,dy)),ux=d<=.01?Math.cos(i+j):dx/d,uy=d<=.01?Math.sin(i+j):dy/d;
-      const gap=a.r+b.r+18,force=(23000/(d*d+500)+Math.max(0,gap-d)*.17)*dt;
+      const gap=a.r+b.r+18,force=(10500/(d*d+500)+Math.max(0,gap-d)*.17)*dt;
       if(!a.pinned){a.vx-=ux*force;a.vy-=uy*force;}
       if(!b.pinned){b.vx+=ux*force;b.vy+=uy*force;}
     }
     for(const e of edges){
       const a=nodes.get(e.a),b=nodes.get(e.b);if(!a||!b)continue;
-      const paper=paperWeight(e),aff=affiliations?e.affiliationWeight*.32:0;
-      if(!paper&&!aff)continue;
-      const dx=b.x-a.x,dy=b.y-a.y,d=Math.max(1,Math.hypot(dx,dy)),target=a.r+b.r+(paper?125:180);
+      const paper=paperWeight(e),curated=e.curated?.82:0,aff=affiliations?e.affiliationWeight*.32:0;
+      if(!paper&&!curated&&!aff)continue;
+      const dx=b.x-a.x,dy=b.y-a.y,d=Math.max(1,Math.hypot(dx,dy)),target=a.r+b.r+(paper||curated?67:130);
       // Normalize by collaboration degree so frequent coauthors do not monopolize space.
       const norm=Math.sqrt(Math.max(1,degree.get(a.id))*Math.max(1,degree.get(b.id)));
-      const spring=(.018*paper/Math.sqrt(norm)+.009*aff)*(d-target)*dt;
+      const spring=(.033*(paper+curated)/Math.sqrt(norm)+.009*aff)*(d-target)*dt;
       if(!a.pinned){a.vx+=dx/d*spring;a.vy+=dy/d*spring;}
       if(!b.pinned){b.vx-=dx/d*spring;b.vy-=dy/d*spring;}
     }
@@ -111,16 +116,17 @@
     const speakers=Array.from(grid.children,card=>({id:card.id,card,name:card.querySelector('h2').textContent.trim(),count:Number(card.dataset.talkCount)||0,role:card.dataset.role,affiliation:card.dataset.affiliation,photo:card.querySelector('img').getAttribute('src'),fallback:card.querySelector('img').dataset.fallback}));
     if(!speakers.length)return;
     const papers=JSON.parse(document.getElementById('coauthor-papers').textContent||'[]')||[],history=JSON.parse(document.getElementById('affiliation-history').textContent||'{}')||{};
-    const edges=combinedEdges(papers,speakers,history),sim=createSimulation(speakers,edges,1.5);
+    const connections=JSON.parse(document.getElementById('speaker-connections').textContent||'[]')||[];
+    const edges=combinedEdges(papers,speakers,history,connections),sim=createSimulation(speakers,edges,1.5);
     const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(motion)motion.checked=!reduced;
     const defs=el('defs'),links=el('g',{class:'network-edges','aria-hidden':'true'}),portraits=el('g',{class:'network-nodes'});
     svg.append(defs,links,portraits);svg.classList.toggle('network-hide-affiliations',!toggle?.checked);
     const edgeElements=[],nodeElements=new Map();
     for(const e of edges){
       const a=sim.nodes.get(e.a),b=sim.nodes.get(e.b),paper=e.papers.length;
-      const line=el('line',{class:'network-link '+(paper?'network-link-paper':'network-link-affiliation'),'data-a':a.id,'data-b':b.id,'stroke-width':paper?1+paperWeight(e)*.8:.9});
-      const description=[...e.papers.map(p=>p.title),...e.institutions.map(name=>'Shared institution: '+name)];
-      line.style.strokeWidth=paper?(1+paperWeight(e)*.8)+'px':'.9px';
+      const line=el('line',{class:'network-link '+(paper?'network-link-paper':e.curated?'network-link-curated':'network-link-affiliation'),'data-a':a.id,'data-b':b.id,'stroke-width':paper?1+paperWeight(e)*.8:.9});
+      const description=[...e.papers.map(p=>p.title),...(e.curated?['Additional connection']:[]),...e.institutions.map(name=>'Shared institution: '+name)];
+      line.style.strokeWidth=paper?(1+paperWeight(e)*.8)+'px':e.curated?'1.65px':'.9px';
       line.append(el('title',{},`${a.name} & ${b.name}: ${description.join('; ')}`));links.append(line);edgeElements.push({e,line});
     }
     function redraw(){
@@ -138,7 +144,7 @@
     function select(id,focus=false){
       const s=sim.nodes.get(id);if(!s)return;selected=id;network.classList.add('network-has-selection');
       if(reset)reset.disabled=false;if(close)close.hidden=false;
-      const related=edges.filter(e=>e.a===id||e.b===id),visible=related.filter(e=>e.papers.length||toggle?.checked),neighbors=new Set([id,...visible.map(e=>e.a===id?e.b:e.a)]);
+      const related=edges.filter(e=>e.a===id||e.b===id),visible=related.filter(e=>e.papers.length||e.curated||toggle?.checked),neighbors=new Set([id,...visible.map(e=>e.a===id?e.b:e.a)]);
       for(const [key,node] of nodeElements){node.classList.toggle('network-selected',key===id);node.classList.toggle('network-dim',!neighbors.has(key));node.setAttribute('aria-pressed',String(key===id));}
       for(const {e,line} of edgeElements){const active=e.a===id||e.b===id;line.classList.toggle('network-link-active',active);line.classList.toggle('network-link-dim',!active);}
       detail.replaceChildren();
@@ -149,6 +155,8 @@
       const heading=html('h3','','Shared papers');detail.append(heading);
       if(!papersByDoi.size)detail.append(html('p','','No shared papers verified in this dataset.'));
       else {const list=html('ul','network-publications');for(const p of papersByDoi.values()){const li=html('li'),a=html('a','',p.title);a.href='https://doi.org/'+p.doi;li.append(a);list.append(li);}detail.append(list);}
+      const curated=related.filter(e=>e.curated);
+      if(curated.length){detail.append(html('h3','','Additional connections'));const list=html('ul','network-publications');for(const e of curated){const other=sim.nodes.get(e.a===id?e.b:e.a),li=html('li'),b=html('button','network-neighbor',other.name);b.type='button';b.addEventListener('click',()=>select(other.id,true));li.append(b);list.append(li);}detail.append(list);}
       const prior=history[id]||[];
       if(prior.length){const list=html('ul','network-publications');for(const rec of prior){const li=html('li'),a=html('a','',rec.institution);a.href=rec.source;li.append(a,document.createTextNode(' · '+rec.kind));list.append(li);}detail.append(detailSection('Previous institutions ('+prior.length+')',list));}
       const institutional=related.filter(e=>e.institutions.length);

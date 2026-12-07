@@ -261,3 +261,7 @@ body.graph-page { height:100dvh; min-height:0; overflow:hidden; }
   .network-has-selection .network-sidebar { display:flex; }
   .network-tip { font-size:.59rem; }
 }
+
+.network-link-curated { stroke:var(--teal); stroke-dasharray:2 3; opacity:.52; }
+.network-link-curated.network-link-active { opacity:.95; }
+.network-legend-curated { border-top-style:dotted; }
