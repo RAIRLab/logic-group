@@ -15,7 +15,8 @@ network: true
     <div class="network-legend">
       <span><i class="network-legend-dot"></i> Portrait size: number of talks</span>
       <span><i class="network-legend-line"></i> Coauthorship · heavier line = more shared papers</span>
-      <span><i class="network-legend-line network-legend-history"></i> Shared institution (weak, optional)</span>
+      <span><i class="network-legend-line network-legend-curated"></i> Additional connection</span>
+      <span><i class="network-legend-line network-legend-history"></i> Shared institution (optional)</span>
       <label class="affiliation-toggle"><input id="network-affiliations" type="checkbox"> Institutional links</label>
       <label><input id="network-motion" type="checkbox" checked> Motion</label>
       <button id="network-reset" type="button" disabled>Clear selection</button>
@@ -34,6 +35,7 @@ network: true
     </div>
   </section>
   <script type="application/json" id="affiliation-history">{{ site.data.affiliation_history | jsonify }}</script>
+  <script type="application/json" id="speaker-connections">{{ site.data.speaker_connections | jsonify }}</script>
   <script type="application/json" id="coauthor-papers">{{ site.data.coauthor_papers | jsonify }}</script>
   <ul class="speaker-grid" aria-label="Logic Group speakers">
     {% assign fallback = '/robot.webp' | relative_url %}
