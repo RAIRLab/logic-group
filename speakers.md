@@ -14,16 +14,23 @@ network: true
   <section class="speaker-network" id="speaker-network" hidden aria-label="Speaker coauthorship network">
     <div class="network-legend">
       <span><i class="network-legend-dot"></i> Portrait size: number of talks</span>
-      <span><i class="network-legend-line"></i> Verified coauthorship (selected papers)</span>
-      <span><i class="network-legend-line network-legend-history"></i> Shared current or previous institution</span>
-      <label class="affiliation-toggle"><input id="network-affiliations" type="checkbox" checked> Institutional links</label>
-      <button id="network-reset" type="button" disabled>Show all</button>
+      <span><i class="network-legend-line"></i> Coauthorship · heavier line = more shared papers</span>
+      <span><i class="network-legend-line network-legend-history"></i> Shared institution (weak, optional)</span>
+      <label class="affiliation-toggle"><input id="network-affiliations" type="checkbox"> Institutional links</label>
+      <label><input id="network-motion" type="checkbox" checked> Motion</label>
+      <button id="network-reset" type="button" disabled>Clear selection</button>
     </div>
-    <div class="network-scroll" tabindex="0" aria-label="Scrollable speaker network">
-      <svg id="network-svg" role="group" aria-label="Speaker network. Select a speaker to see their profile and coauthors."></svg>
-    </div>
-    <div id="network-detail" class="network-detail" aria-live="polite">
-      <p>Select a portrait to see shared papers and institutional connections. Shared institutions do not imply that speakers were there at the same time.</p>
+    <div class="network-workspace">
+      <div class="network-canvas" aria-label="Interactive speaker network">
+        <svg id="network-svg" role="group" aria-label="Speaker network. Select or drag a portrait."></svg>
+        <p class="network-tip">Drag a portrait to rearrange · Select for details</p>
+      </div>
+      <aside class="network-sidebar" aria-label="Speaker details">
+        <div class="network-sidebar-bar"><span>Speaker details</span><button type="button" id="network-close" aria-label="Close speaker details" hidden>×</button></div>
+        <div id="network-detail" class="network-detail" aria-live="polite">
+          <p>Select a portrait to see academic profiles and related papers.</p>
+        </div>
+      </aside>
     </div>
   </section>
   <script type="application/json" id="affiliation-history">{{ site.data.affiliation_history | jsonify }}</script>

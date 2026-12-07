@@ -210,3 +210,54 @@ tr:target { background: var(--surface); outline: 2px solid var(--teal); outline-
 .affiliation-toggle { display: inline-flex; align-items: center; gap: .35rem; margin-inline-start: auto; }
 .affiliation-toggle input { accent-color: var(--teal); }
 .network-neighbor { padding: 0; border: none; background: none; color: var(--teal); cursor: pointer; text-decoration: underline; }
+
+/* The live graph occupies a single viewport; the regular Grid restores page scrolling. */
+body.graph-page { height:100dvh; min-height:0; overflow:hidden; }
+.graph-page main#main { display:flex; flex-direction:column; flex:1; min-height:0; padding-top:0; padding-bottom:.65rem; }
+.graph-page .crumb,.graph-page .footer { display:none; }
+.graph-page .speakers-directory { display:flex; flex-direction:column; flex:1; min-height:0; width:100%; padding-bottom:0; }
+.graph-page .speakers-directory .intro { padding:.48rem 0 .55rem; }
+.graph-page .speakers-directory h1 { font-size:clamp(1.5rem,3vw,2.5rem); }
+.graph-page .speaker-view-switch { align-self:flex-start; margin-bottom:.55rem; padding:.15rem; flex:none; }
+.graph-page .speaker-view-switch button { min-height:31px; padding:.24rem .65rem; font-size:.85rem; }
+.graph-page .speaker-network { display:flex; flex-direction:column; flex:1; min-height:0; }
+.graph-page .network-legend { padding:.45rem .7rem; font-size:.74rem; gap:.3rem .85rem; flex:none; }
+.graph-page .network-legend span { gap:.3rem; }
+.graph-page .network-legend label { display:inline-flex; align-items:center; gap:.2rem; white-space:nowrap; }
+.graph-page .affiliation-toggle { margin-inline-start:0; }
+.graph-page .network-legend button { font-size:.73rem; }
+.network-workspace { display:grid; grid-template-columns:minmax(0,1fr) minmax(225px,285px); flex:1; min-height:0; position:relative; }
+.network-canvas { min-width:0; min-height:0; position:relative; overflow:hidden; }
+.graph-page #network-svg { display:block; width:100%; height:100%; min-width:0; touch-action:none; }
+.network-tip { position:absolute; bottom:.4rem; left:.55rem; font-size:.68rem; color:var(--muted); pointer-events:none; }
+.network-sidebar { border-inline-start:1px solid var(--rule); display:flex; flex-direction:column; min-height:0; min-width:0; background:var(--paper); }
+.network-sidebar-bar { display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-size:.76rem; padding:.65rem .85rem; border-bottom:1px solid var(--rule); }
+.network-sidebar-bar button { background:none; border:0; color:var(--ink); font-size:1.4rem; line-height:1; cursor:pointer; }
+.network-sidebar-bar button[hidden] { display:none; }
+.graph-page .network-detail { border-top:0; padding:.8rem .85rem; min-height:0; overflow-y:auto; flex:1; overscroll-behavior:contain; font-size:.84rem; }
+.graph-page .network-detail h2 { font-size:1.2rem; margin:0; overflow-wrap:anywhere; }
+.graph-page .network-detail h3 { font-size:1rem; margin-top:.8rem; }
+.network-profile { display:flex; align-items:center; gap:.65rem; margin-bottom:.65rem; }
+.network-profile-image { width:49px; height:49px; object-fit:cover; border-radius:50%; flex:none; }
+.network-profile-count { margin:.38rem 0; }
+.graph-page .network-detail .profiles { gap:.2rem .55rem; }
+.graph-page .network-detail .profiles a { font-size:.77rem; }
+.graph-page .network-publications { margin:.45rem 0 .7rem; padding-inline-start:1rem; line-height:1.42; }
+.graph-page .network-publications li { margin-bottom:.4rem; overflow-wrap:anywhere; }
+.network-detail-group { margin-top:.65rem; padding-top:.55rem; border-top:1px solid var(--rule); }
+.network-detail-group summary { cursor:pointer; font-weight:600; }
+
+.graph-page .network-name { visibility:hidden; font-size:13px; }
+.graph-page .network-node:hover .network-name,.graph-page .network-node:focus .network-name,.graph-page .network-selected .network-name { visibility:visible; }
+.graph-page .network-node { touch-action:none; }
+.graph-page .network-node-ring { stroke-width:1.6; }
+@media(max-width:700px) {
+  .graph-page main#main { padding-inline:.45rem; padding-bottom:.35rem; }
+  .graph-page .speakers-directory .intro { padding:.3rem 0 .35rem; }
+  .graph-page .speaker-view-switch { margin-bottom:.35rem; }
+  .graph-page .network-legend { gap:.25rem .55rem; font-size:.65rem; padding:.35rem .5rem; }
+  .network-workspace { grid-template-columns:minmax(0,1fr); }
+  .network-sidebar { display:none; position:absolute; inset:0 0 0 auto; width:min(78%,290px); z-index:3; box-shadow:-5px 0 18px #0003; }
+  .network-has-selection .network-sidebar { display:flex; }
+  .network-tip { font-size:.59rem; }
+}
