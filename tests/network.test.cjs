@@ -55,11 +55,28 @@ test('secondary grid weighting remains intact',()=>{
   assert.deepEqual(weightedSpeakerOrder(cards,()=>.5).map(x=>x.id),['frequent','prof','regular','ms']);
 });
 
-test('all six requested connections are present by default and do not invent coauthorship',()=>{
-  assert.equal(connections.length,6);
-  assert.equal(edges.filter(e=>e.curated).length,6);
+test('all seven requested connections are present by default and do not invent coauthorship',()=>{
+  assert.equal(connections.length,7);
+  assert.equal(edges.filter(e=>e.curated).length,7);
   for(const c of connections){const e=edges.find(e=>[e.a,e.b].includes(c.a)&&[e.a,e.b].includes(c.b));assert(e.curated);assert.equal(e.papers.length,0);}
   const visible=edges.filter(e=>e.papers.length||e.curated);
-  assert.equal(visible.length,46);
+  assert.equal(visible.length,47);
   assert.equal(new Set(visible.flatMap(e=>[e.a,e.b])).size,26);
+});
+
+test('idle motion stays within a gentle two-unit drift without altering physics positions',()=>{
+  const {ambientPosition}=require('../assets/network.js');
+  const sim=createSimulation(speakers,edges,1.5);
+  for(let i=0;i<500;i++)stepSimulation(sim,{ambient:false});
+  const node=sim.points[0],original=[node.x,node.y],first=ambientPosition(node,0);
+  for(let t=0;t<1200;t++){
+    const p=ambientPosition(node,t);
+    assert(Math.abs(p.x-node.x)<=2.000001);
+    assert(Math.abs(p.y-node.y)<=2.000001);
+    assert.deepEqual([node.x,node.y],original);
+  }
+  assert.notDeepEqual(ambientPosition(node,120),first);
+  assert.deepEqual(ambientPosition(node,120,false),{x:node.x,y:node.y});
+  node.pinned=true;
+  assert.deepEqual(ambientPosition(node,120),{x:node.x,y:node.y});
 });
