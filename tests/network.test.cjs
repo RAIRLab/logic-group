@@ -1,22 +1,25 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { sizeFor, clusterLayout, coauthorEdges } = require('../assets/network.js');
+const { sizeFor, clusterLayout, coauthorEdges, affiliationEdges, combinedEdges, hullFor } = require('../assets/network.js');
 const { speakerWeight, weightedSpeakerOrder } = require('../assets/portraits.js');
 const roster = require('../_data/speakers.json');
 const talks = require('../_data/talks.json');
 const papers = require('../_data/coauthor_papers.json');
+const history = require('../_data/affiliation_history.json');
 const speakers = roster.map(s => ({...s, count: talks.filter(t => t.speakers.includes(s.id)).length}));
 test('every speaker appears once, in the correct cluster, without portrait overlap', () => {
-  const layout = clusterLayout(speakers);
+  const connections=combinedEdges(papers,speakers,history);
+  const layout = clusterLayout(speakers,history,connections);
   const nodes = [...layout.nodes.values()];
   assert.equal(nodes.length, roster.length);
-  assert.equal(layout.clusters.length, new Set(roster.map(s=>s.affiliation)).size);
+  assert.equal(layout.clusters.flatMap(c=>c.members).length,roster.length);
+  assert(layout.clusters.length<new Set(roster.map(s=>s.affiliation)).size);
   assert.equal(Math.max(...nodes.map(s=>s.r)),2*Math.min(...nodes.map(s=>s.r)));
   for(const n of nodes) {
-    const c=layout.clusters.find(c=>c.affiliation===n.affiliation);
+    const c=layout.clusters.find(c=>c.members.some(s=>s.id===n.id));
     assert(c.members.some(s=>s.id===n.id));
-    assert(n.x-n.r>=c.x&&n.x+n.r<=c.x+c.width);
-    assert(n.y-n.r>=c.y&&n.y+n.r<=c.y+c.height);
+    assert(n.x-n.r>=0&&n.x+n.r<=layout.width);
+    assert(n.y-n.r>=0&&n.y+n.r<=layout.height);
   }
   for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++)assert(Math.hypot(nodes[i].x-nodes[j].x,nodes[i].y-nodes[j].y)>nodes[i].r+nodes[j].r);
 });
@@ -47,4 +50,25 @@ test('secondary grid favors professors and frequent speakers without excluding M
   const card=(id,role,talkCount)=>({id,dataset:{role,talkCount}});
   const cards=[card('regular','Researcher',1),card('prof','Assistant Professor',1),card('ms','M.S. Student',1),card('frequent','Researcher',5)];
   assert.deepEqual(weightedSpeakerOrder(cards,()=>.5).map(x=>x.id),['frequent','prof','regular','ms']);
+});
+
+test('historical affiliations add evidence-backed connections without altering published-paper links',()=>{
+  const edges=affiliationEdges(speakers,history);
+  const all=combinedEdges(papers,speakers,history);
+  const ids=new Set(speakers.map(s=>s.id));
+  for(const [id,records] of Object.entries(history)) {
+    assert(ids.has(id));assert(records.every(r=>r.institution&&r.kind&&r.source.startsWith('https://')));
+  }
+  const link=(a,b)=>edges.find(e=>[e.a,e.b].includes(a)&&[e.a,e.b].includes(b));
+  assert(link('james-oswald','armin-karic').institutions.includes('University at Albany, SUNY'));
+  assert(link('brandon-rozek','melvin-fitting').institutions.includes('Rensselaer Polytechnic Institute'));
+  assert(link('thomas-ferguson','marta-bilkova').institutions.includes('Czech Academy of Sciences'));
+  assert(link('thomas-ferguson','bradley-allen').institutions.includes('University of Amsterdam'));
+  assert.equal(all.filter(e=>e.papers.length).length,40);
+  assert.equal(new Set(all.map(e=>[e.a,e.b].sort().join('|'))).size,all.length);
+  assert(all.some(e=>!e.papers.length&&e.institutions.length));
+  const layout=clusterLayout(speakers,history,all);
+  const rpi=layout.clusters.find(c=>c.affiliation==='Rensselaer Polytechnic Institute');
+  assert(rpi.members.some(s=>s.id==='brandon-rozek')&&rpi.members.some(s=>s.id==='melvin-fitting'));
+  assert(hullFor(rpi.members.map(s=>layout.nodes.get(s.id))).length>=3);
 });

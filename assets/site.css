@@ -179,12 +179,16 @@ tr:target { background: var(--surface); outline: 2px solid var(--teal); outline-
 .network-legend-line { width: 1.3rem; border-top: 2px solid var(--teal); }
 .network-scroll { overflow: auto; max-width: 100%; }
 #network-svg { display: block; width: 100%; min-width: 950px; height: auto; }
-.network-hull { stroke: var(--rule); stroke-width: 1.2; fill: var(--paper); stroke-dasharray: 5 4; }
-.network-affiliation { font-size: 10px; fill: var(--muted); font-weight: 600; }
-.network-link { stroke: var(--teal); opacity: .36; stroke-width: 1.25; }
+.network-hull { stroke: var(--teal); stroke-opacity: .24; stroke-width: 1.2; stroke-linejoin: round; fill: var(--teal); fill-opacity: .055; }
+.network-affiliation { font-size: 13px; fill: var(--muted); font-weight: 600; stroke: var(--surface); stroke-width: 4px; paint-order: stroke; }
+.network-link { stroke: var(--teal); opacity: .42; stroke-width: 1.4; }
+.network-link-affiliation { stroke: var(--muted); stroke-dasharray: 4 5; opacity: .19; stroke-width: 1.1; }
+.network-hide-affiliations .network-link-affiliation { display: none; }
 .network-link-active { opacity: .95; stroke-width: 2.2; }
+.network-link-affiliation.network-link-active { opacity: .65; stroke-width: 1.8; }
 .network-link-dim { opacity: .08; }
-.network-node { cursor: pointer; transition: opacity .15s; }
+.network-node { cursor: grab; transition: opacity .15s; }
+.network-node:active { cursor: grabbing; }
 .network-node-ring { fill: var(--paper); stroke: var(--rule); stroke-width: 1.5; }
 .network-node:hover .network-node-ring, .network-node:focus .network-node-ring, .network-selected .network-node-ring { stroke: var(--teal); stroke-width: 3; }
 .network-node:focus { outline: none; }
@@ -201,3 +205,8 @@ tr:target { background: var(--surface); outline: 2px solid var(--teal); outline-
 
 .network-legend button { margin-left: auto; background: transparent; border: 1px solid var(--rule); color: var(--ink); border-radius: .25rem; padding: .2rem .55rem; cursor:pointer; }
 .network-legend button:disabled { opacity: .45; cursor: default; }
+
+.network-legend-history { border-color: var(--muted); border-top-style: dashed; }
+.affiliation-toggle { display: inline-flex; align-items: center; gap: .35rem; margin-inline-start: auto; }
+.affiliation-toggle input { accent-color: var(--teal); }
+.network-neighbor { padding: 0; border: none; background: none; color: var(--teal); cursor: pointer; text-decoration: underline; }

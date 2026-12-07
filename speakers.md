@@ -15,16 +15,18 @@ network: true
     <div class="network-legend">
       <span><i class="network-legend-dot"></i> Portrait size: number of talks</span>
       <span><i class="network-legend-line"></i> Verified coauthorship (selected papers)</span>
-      <span>Grouped by current affiliation</span>
+      <span><i class="network-legend-line network-legend-history"></i> Shared current or previous institution</span>
+      <label class="affiliation-toggle"><input id="network-affiliations" type="checkbox" checked> Institutional links</label>
       <button id="network-reset" type="button" disabled>Show all</button>
     </div>
     <div class="network-scroll" tabindex="0" aria-label="Scrollable speaker network">
       <svg id="network-svg" role="group" aria-label="Speaker network. Select a speaker to see their profile and coauthors."></svg>
     </div>
     <div id="network-detail" class="network-detail" aria-live="polite">
-      <p>Select a speaker to see their profile, talks, and shared publications.</p>
+      <p>Select a portrait to see shared papers and institutional connections. Shared institutions do not imply that speakers were there at the same time.</p>
     </div>
   </section>
+  <script type="application/json" id="affiliation-history">{{ site.data.affiliation_history | jsonify }}</script>
   <script type="application/json" id="coauthor-papers">{{ site.data.coauthor_papers | jsonify }}</script>
   <ul class="speaker-grid" aria-label="Logic Group speakers">
     {% assign fallback = '/robot.webp' | relative_url %}
