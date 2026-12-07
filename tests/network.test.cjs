@@ -64,19 +64,18 @@ test('all seven requested connections are present by default and do not invent c
   assert.equal(new Set(visible.flatMap(e=>[e.a,e.b])).size,26);
 });
 
-test('idle motion stays within a gentle two-unit drift without altering physics positions',()=>{
-  const {ambientPosition}=require('../assets/network.js');
-  const sim=createSimulation(speakers,edges,1.5);
-  for(let i=0;i<500;i++)stepSimulation(sim,{ambient:false});
-  const node=sim.points[0],original=[node.x,node.y],first=ambientPosition(node,0);
-  for(let t=0;t<1200;t++){
-    const p=ambientPosition(node,t);
-    assert(Math.abs(p.x-node.x)<=2.000001);
-    assert(Math.abs(p.y-node.y)<=2.000001);
-    assert.deepEqual([node.x,node.y],original);
+test('interactive physics eases to a full stop and never vibrates while idle',()=>{
+  const {settleFrame}=require('../assets/network.js');
+  for(const aspect of [.55,1.5,2.3]){
+    const sim=createSimulation(speakers,edges,aspect);
+    for(let i=0;i<500;i++)stepSimulation(sim,{ambient:false});
+    const node=sim.points[0];node.vx=5;const first=[node.x,node.y];
+    let remaining=180;
+    while(remaining>0)remaining=settleFrame(sim,remaining,1);
+    check(sim);assert.notDeepEqual([node.x,node.y],first);
+    const state=sim.points.map(n=>[n.x,n.y,n.vx,n.vy]);
+    assert(state.every(p=>p[2]===0&&p[3]===0));
+    for(let i=0;i<600;i++)assert.equal(settleFrame(sim,0,1),0);
+    assert.deepEqual(sim.points.map(n=>[n.x,n.y,n.vx,n.vy]),state);
   }
-  assert.notDeepEqual(ambientPosition(node,120),first);
-  assert.deepEqual(ambientPosition(node,120,false),{x:node.x,y:node.y});
-  node.pinned=true;
-  assert.deepEqual(ambientPosition(node,120),{x:node.x,y:node.y});
 });

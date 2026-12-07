@@ -101,11 +101,15 @@
     }
     return sim;
   }
-  // Bounded visual motion leaves the settled physics layout at rest.
-  // Each portrait floats by at most two SVG units per axis.
-  function ambientPosition(n,tick,enabled=true){
-    if(!enabled||n.pinned)return {x:n.x,y:n.y};
-    return {x:n.x+2*Math.sin(tick*.012+n.phase),y:n.y+2*Math.cos(tick*.010+n.phase)};
+  // Run physics only after an interaction, then ease it to a complete stop.
+  function settleFrame(sim,remaining,dt=1,affiliations=false){
+    if(remaining<=0)return 0;
+    const elapsed=Math.min(remaining,Math.max(0,dt));
+    const ease=Math.min(1,remaining/40);
+    if(elapsed>0)stepSimulation(sim,{dt:elapsed*ease,ambient:false,affiliations});
+    const next=Math.max(0,remaining-elapsed);
+    if(next===0)for(const n of sim.points){n.vx=0;n.vy=0;}
+    return next;
   }
   function resizeSimulation(sim,aspect){
     const next=dimensions(aspect),sx=next.width/sim.width,sy=next.height/sim.height;
@@ -137,9 +141,8 @@
     }
     let selected=null,graphActive=false,frame=0,previous=0,settling=0;
     function redraw(){
-      const positions=new Map(sim.points.map(n=>[n.id,ambientPosition(n,sim.tick,!!motion?.checked&&graphActive)]));
-      for(const {e,line} of edgeElements){const a=positions.get(e.a),b=positions.get(e.b);line.setAttribute('x1',a.x);line.setAttribute('y1',a.y);line.setAttribute('x2',b.x);line.setAttribute('y2',b.y);}
-      for(const [id,n] of positions)nodeElements.get(id)?.setAttribute('transform',`translate(${n.x.toFixed(2)} ${n.y.toFixed(2)})`);
+      for(const {e,line} of edgeElements){const a=sim.nodes.get(e.a),b=sim.nodes.get(e.b);line.setAttribute('x1',a.x);line.setAttribute('y1',a.y);line.setAttribute('x2',b.x);line.setAttribute('y2',b.y);}
+      for(const n of sim.points)nodeElements.get(n.id)?.setAttribute('transform',`translate(${n.x.toFixed(2)} ${n.y.toFixed(2)})`);
     }
     function clearSelection(){
       selected=null;network.classList.remove('network-has-selection');for(const g of nodeElements.values()){g.classList.remove('network-selected','network-dim');g.setAttribute('aria-pressed','false');}
@@ -180,20 +183,20 @@
       let drag=null,moved=false;
       function svgPoint(e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse());}
       g.addEventListener('pointerdown',e=>{if(e.button!==0)return;const p=svgPoint(e);drag={x:p.x-s.x,y:p.y-s.y,sx:p.x,sy:p.y,lastX:s.x,lastY:s.y};moved=false;s.pinned=true;g.setPointerCapture(e.pointerId);});
-      g.addEventListener('pointermove',e=>{if(!drag)return;const p=svgPoint(e);if(Math.hypot(p.x-drag.sx,p.y-drag.sy)>4)moved=true;if(!moved)return;drag.lastX=s.x;drag.lastY=s.y;s.x=p.x-drag.x;s.y=p.y-drag.y;settling=180;clamp(s,sim,false);redraw();});
-      function end(){if(!drag)return;s.pinned=false;if(moved){settling=180;s.vx=Math.max(-4,Math.min(4,(s.x-drag.lastX)*.20));s.vy=Math.max(-4,Math.min(4,(s.y-drag.lastY)*.20));}drag=null;if(!motion?.checked){for(let i=0;i<15;i++)stepSimulation(sim,{ambient:false,affiliations:toggle?.checked});redraw();}}
+      g.addEventListener('pointermove',e=>{if(!drag)return;const p=svgPoint(e);if(Math.hypot(p.x-drag.sx,p.y-drag.sy)>4)moved=true;if(!moved)return;drag.lastX=s.x;drag.lastY=s.y;s.x=p.x-drag.x;s.y=p.y-drag.y;settling=180;clamp(s,sim,false);redraw();start();});
+      function end(){if(!drag)return;s.pinned=false;if(moved){settling=180;s.vx=Math.max(-4,Math.min(4,(s.x-drag.lastX)*.20));s.vy=Math.max(-4,Math.min(4,(s.y-drag.lastY)*.20));}drag=null;start();if(!motion?.checked){for(let i=0;i<15;i++)stepSimulation(sim,{ambient:false,affiliations:toggle?.checked});redraw();}}
       g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);g.addEventListener('lostpointercapture',end);
       g.addEventListener('click',()=>{if(!moved)select(s.id);moved=false;});
       g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(s.id);}});
       portraits.append(g);nodeElements.set(s.id,g);
     }
-    function animation(now){frame=0;if(!graphActive||!motion?.checked||document.hidden)return;const dt=previous?Math.min(1.5,(now-previous)/16.667):1;previous=now;if(settling>0){stepSimulation(sim,{dt,ambient:false,affiliations:toggle?.checked});settling=Math.max(0,settling-dt);}else sim.tick+=dt;redraw();frame=requestAnimationFrame(animation);}
-    function start(){if(!frame&&graphActive&&motion?.checked&&!document.hidden){previous=0;frame=requestAnimationFrame(animation);}}
+    function animation(now){frame=0;if(!graphActive||!motion?.checked||document.hidden)return;const dt=previous?Math.min(1.5,(now-previous)/16.667):1;previous=now;settling=settleFrame(sim,settling,dt,toggle?.checked);redraw();if(settling>0)frame=requestAnimationFrame(animation);else previous=0;}
+    function start(){if(!frame&&settling>0&&graphActive&&motion?.checked&&!document.hidden){previous=0;frame=requestAnimationFrame(animation);}}
     function stop(){if(frame)cancelAnimationFrame(frame);frame=0;previous=0;}
-    function fit(){const rect=canvas.getBoundingClientRect();if(!rect.width||!rect.height)return;resizeSimulation(sim,rect.width/rect.height);svg.setAttribute('viewBox',`0 0 ${sim.width} ${sim.height}`);for(let i=0;i<500;i++)stepSimulation(sim,{ambient:false,affiliations:toggle?.checked});settling=0;redraw();}
+    function fit(){const rect=canvas.getBoundingClientRect();if(!rect.width||!rect.height)return;resizeSimulation(sim,rect.width/rect.height);svg.setAttribute('viewBox',`0 0 ${sim.width} ${sim.height}`);for(let i=0;i<350;i++)stepSimulation(sim,{ambient:false,affiliations:toggle?.checked});settling=120;redraw();start();}
     const observer=new ResizeObserver(()=>{if(graphActive)fit();});observer.observe(canvas);
     for(let i=0;i<500;i++)stepSimulation(sim,{ambient:false});redraw();
-    toggle?.addEventListener('change',()=>{svg.classList.toggle('network-hide-affiliations',!toggle.checked);if(selected)select(selected);settling=180;if(!motion?.checked){for(let i=0;i<80;i++)stepSimulation(sim,{ambient:false,affiliations:toggle.checked});redraw();}});
+    toggle?.addEventListener('change',()=>{svg.classList.toggle('network-hide-affiliations',!toggle.checked);if(selected)select(selected);settling=180;start();if(!motion?.checked){for(let i=0;i<80;i++)stepSimulation(sim,{ambient:false,affiliations:toggle.checked});redraw();}});
     motion?.addEventListener('change',()=>{if(motion.checked)start();else{stop();redraw();}});
     reset?.addEventListener('click',clearSelection);close?.addEventListener('click',clearSelection);
     svg.addEventListener('keydown',e=>{if(e.key==='Escape')clearSelection();});
@@ -208,6 +211,6 @@
     mode('graph');if(location.hash&&sim.nodes.has(location.hash.slice(1)))select(location.hash.slice(1));
     window.addEventListener('hashchange',()=>{if(sim.nodes.has(location.hash.slice(1)))select(location.hash.slice(1));});
   }
-  if(typeof module!=='undefined')module.exports={sizeFor,coauthorEdges,affiliationEdges,combinedEdges,paperWeight,createSimulation,stepSimulation,resizeSimulation,canonicalInstitution,ambientPosition};
+  if(typeof module!=='undefined')module.exports={sizeFor,coauthorEdges,affiliationEdges,combinedEdges,paperWeight,createSimulation,stepSimulation,resizeSimulation,canonicalInstitution,settleFrame};
   if(typeof document!=='undefined')document.addEventListener('DOMContentLoaded',init,{once:true});
 })();
